@@ -1,0 +1,116 @@
+openapi: 3.0.3
+info:
+  title: Cloud Deployment Orchestrator (US7)
+  version: 1.0.0
+  description: >-
+    Conceptual API contract mirroring the bash deployment entrypoint for the Modern
+    Media Hub. Each CLI flag maps to a request field so the workflow can be
+    automated from pipelines that prefer HTTP semantics.
+paths:
+  /deployment/run:
+    post:
+      summary: Trigger a static site deployment to Azure Storage
+      description: >-
+        Executes the provisioning + upload workflow. In CLI form this maps to
+  `./scripts/deploy/deploy.sh --resource-group ... --location ... --storage-account ...`.
+  Optional flags `--skip-build`, `--skip-media`, and `--dry-run` map to boolean
+  properties in the request payload.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/DeploymentRequest'
+      responses:
+        '202':
+          description: Deployment accepted
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DeploymentResponse'
+        '400':
+          description: Missing or invalid parameters
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '401':
+          description: Azure authentication missing or expired
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Failed to provision or upload assets
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+components:
+  schemas:
+    DeploymentRequest:
+      type: object
+      required:
+        - resourceGroupName
+        - location
+        - storageAccountName
+      properties:
+        resourceGroupName:
+          type: string
+          description: Target Azure resource group name.
+        location:
+          type: string
+          description: Azure region (e.g., `westeurope`, `eastus`).
+        storageAccountName:
+          type: string
+          description: Lowercase storage account identifier (3-24 alphanumeric characters).
+        skipBuild:
+          type: boolean
+          default: false
+          description: Mirror of `--skip-build`; caller guarantees `out/` already exists.
+        dryRun:
+          type: boolean
+          default: false
+          description: Skip provisioning and uploads, run prerequisite checks only.
+        includeMediaAssets:
+          type: boolean
+          default: true
+          description: When false, maps to CLI flag `--skip-media`.
+    DeploymentResponse:
+      type: object
+      required:
+        - deploymentId
+        - status
+        - webEndpoint
+      properties:
+        deploymentId:
+          type: string
+          description: Identifier for tracking asynchronous status.
+        status:
+          type: string
+          enum: [Accepted, Running, Succeeded, Failed]
+          description: Current state of the deployment workflow.
+        webEndpoint:
+          type: string
+          format: uri
+          description: Azure static website URL emitted after upload completes.
+        webFileCount:
+          type: integer
+          description: Number of files uploaded from the Next.js static export directory.
+        mediaFileCount:
+          type: integer
+          description: Number of files uploaded from `public/content` when enabled.
+        uploadedFileCount:
+          type: integer
+          description: Total number of files pushed to the `$web` container.
+    ErrorResponse:
+      type: object
+      required:
+        - error
+      properties:
+        error:
+          type: string
+          description: Error identifier or message.
+        detail:
+          type: string
+          description: Additional context for troubleshooting.

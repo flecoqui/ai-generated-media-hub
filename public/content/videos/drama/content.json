@@ -1,0 +1,22 @@
+{
+  "contentTitle": "Drama Premieres",
+  "contentImage": "/content/images/videos.svg",
+  "mediaItemList": [
+    {
+      "type": "video",
+      "title": "The North Wind",
+      "description": "A family saga set in icy frontiers",
+      "duration": "01:42:00",
+      "url": "/content/media/videos/movie1.mp4",
+      "imageUrl": "/content/media/videos/movie1.jpg"
+    },
+    {
+      "type": "video",
+      "title": "Glass Cities",
+      "description": "Urban lives colliding in neon skylines",
+      "duration": "01:58:00",
+      "url": "/content/media/videos/movie2.mp4",
+      "imageUrl": "/content/media/videos/movie2.jpg"
+    }
+  ]
+}

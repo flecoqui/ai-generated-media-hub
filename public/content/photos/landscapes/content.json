@@ -1,0 +1,20 @@
+{
+  "contentTitle": "Landscapes",
+  "contentImage": "/content/images/photos.svg",
+  "mediaItemList": [
+    {
+      "type": "photo",
+      "title": "Mountain Sunrise",
+      "description": "Sunrise over the alpine peaks",
+      "url": "/content/media/photos/SPRING.jpg",
+      "imageUrl": "/content/media/photos/SPRING.jpg"
+    },
+    {
+      "type": "photo",
+      "title": "Forest Trail",
+      "description": "A tranquil woodland path",
+      "url": "/content/media/photos/TREES.jpg",
+      "imageUrl": "/content/media/photos/TREES.jpg"
+    }
+  ]
+}

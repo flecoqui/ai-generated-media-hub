@@ -1,0 +1,259 @@
+{
+  "app": {
+    "brand": "MediaHub",
+    "footer": "© {{year}} MediaHub。保留所有權利。"
+  },
+  "navigation": {
+    "open": "開啟導覽",
+    "close": "關閉導覽",
+    "explore": "探索",
+    "settings": "設定"
+  },
+  "settings": {
+    "title": "自訂體驗",
+    "themeLabel": "主題",
+    "themeDescription": "選擇按鈕與重點的強調色。",
+    "languageLabel": "語言",
+    "languageDescription": "選擇介面語言。",
+    "themes": {
+      "blue": "藍色",
+      "green": "綠色",
+      "grey": "灰色",
+      "orange": "橘色",
+      "purple": "紫色"
+    }
+  },
+  "categories": {
+    "photos": "相片",
+    "audios": "音訊",
+    "videos": "影片",
+    "radios": "廣播",
+    "tvchannels": "電視頻道",
+    "pages": "頁面"
+  },
+  "media": {
+    "gridAria": "「{{heading}}」的媒體網格"
+  },
+  "languages": {
+    "en": "英文",
+    "fr": "法文",
+    "de": "德文",
+    "it": "義大利文",
+    "es": "西班牙文",
+    "pt": "葡萄牙文",
+    "nl": "荷蘭語",
+    "zh-Hant": "繁體中文",
+    "ja": "日文",
+    "ko": "韓文",
+    "ta": "泰米爾文",
+    "sv": "瑞典語",
+    "ka": "喬治亞文"
+  },
+  "buttons": {
+    "open": "開啟{{title}}",
+    "play": "播放",
+    "pause": "暫停",
+    "stop": "停止",
+    "download": "下載",
+    "fullscreenEnter": "進入全螢幕",
+    "fullscreenExit": "離開全螢幕",
+    "next": "下一筆",
+    "previous": "上一筆",
+    "close": "關閉"
+  },
+  "status": {
+    "audio": {
+      "idle": "準備播放",
+      "loading": "音訊載入中…",
+      "playing": "播放中",
+      "paused": "已暫停",
+      "stopped": "已停止",
+      "ended": "播放完成",
+      "error": "播放錯誤"
+    },
+    "video": {
+      "idle": "準備播放",
+      "loading": "影片載入中…",
+      "playing": "播放中",
+      "paused": "已暫停",
+      "stopped": "已停止",
+      "ended": "播放結束",
+      "error": "播放錯誤"
+    },
+    "radio": {
+      "idle": "準備串流",
+      "loading": "連線中…",
+      "playing": "直播中",
+      "paused": "已暫停",
+      "stopped": "已停止",
+      "error": "串流無法使用"
+    },
+    "tv": {
+      "idle": "準備串流",
+      "loading": "連線中…",
+      "playing": "現在直播",
+      "paused": "已暫停",
+      "stopped": "已停止",
+      "error": "串流無法使用"
+    }
+  },
+  "photoViewer": {
+    "close": "關閉相片檢視",
+    "next": "檢視下一張相片",
+    "previous": "檢視上一張相片",
+    "position": "{{current}} / {{total}}",
+    "dialog": "{{title}} 檢視器",
+    "enterFullscreen": "進入全螢幕",
+    "exitFullscreen": "離開全螢幕"
+  },
+  "home": {
+    "heading": "探索媒體",
+    "subtitle": "開始你的媒體旅程",
+    "categories": {
+      "photos": {
+        "description": "瀏覽精選的相片收藏"
+      },
+      "audios": {
+        "description": "探索藝人、專輯與曲目"
+      },
+      "videos": {
+        "description": "深入隨選電影與節目"
+      },
+      "radios": {
+        "description": "收聽現場廣播電台"
+      },
+      "tvchannels": {
+        "description": "收看直播電視頻道"
+      },
+      "pages": {
+        "description": "預覽介面模型與版面配置"
+      }
+    }
+  },
+  "photos": {
+    "heading": "照片精選集",
+    "gridSubtitle": "選擇一個照片精選集",
+    "galleryHeading": "精選照片",
+    "descriptions": {
+      "mountains-forests-and-oceans": "山脈、森林與海洋",
+      "architectural-highlights-from-major-cities": "主要城市的建築亮點",
+      "evening-glow-over-a-seaside-town": "夕陽映照的海濱小鎮",
+      "sun-seekers-on-the-waterfront-boulevard": "海濱大道上享受陽光的人們"
+    }
+  },
+  "audios": {
+    "heading": "探索音訊",
+    "gridSubtitle": "選擇藝人或專輯",
+    "descriptions": {
+      "alternative-rock-favorites": "另類搖滾經典",
+      "icelandic-folk-pop-moods": "冰島民謠流行氛圍",
+      "electric-jazz-explorations": "電爵士探索",
+      "bbc-radio-1-session-recording": "BBC Radio 1 現場錄音",
+      "unplugged-reinterpretation": "原聲重製版",
+      "warm-acoustic-opener": "溫暖的木吉他開場",
+      "gentle-love-song-rendition": "柔情演繹的情歌",
+      "title-track-with-marcus-miller": "與 Marcus Miller 合作的同名曲",
+      "atmospheric-album-closer": "營造氛圍的專輯終曲"
+    }
+  },
+  "radios": {
+    "heading": "直播電台",
+    "gridSubtitle": "選擇電台類別",
+    "descriptions": {
+      "france-inter": "新聞、談話與娛樂",
+      "france-info": "全天候新聞與分析",
+      "fip": "多元音樂混合",
+      "france-culture": "文化、哲學與專訪",
+      "france-musique": "古典與爵士節目",
+      "rmc": "古典與爵士節目",
+      "europe1": "古典與爵士節目",
+      "rtl": "古典與爵士節目",
+      "france-bleu-armorique": "新聞、談話與娛樂",
+      "radio-bonheur": "新聞、談話與娛樂"
+    }
+  },
+  "videos": {
+    "heading": "精選影片類型",
+    "gridSubtitle": "選擇一個影片精選集",
+    "descriptions": {
+      "character-driven-storytelling": "以角色為核心的敘事",
+      "real-world-perspectives": "真實世界的觀點",
+      "a-family-saga-set-in-icy-frontiers": "以冰封邊境為舞台的家族史詩",
+      "urban-lives-colliding-in-neon-skylines": "霓虹天際線下交錯的城市人生",
+      "tracking-climate-change-through-the-tides": "透過潮汐追蹤氣候變遷",
+      "extended-interviews-with-marine-researchers": "與海洋研究人員的深度訪談"
+    }
+  },
+  "tvchannels": {
+    "heading": "直播電視頻道",
+    "gridSubtitle": "選擇頻道類別",
+    "descriptions": {
+      "leading-french-television-network": "法國領先的電視網路",
+      "french-public-television-service": "法國公共電視服務",
+      "french-regional-public-television": "法國區域公共電視",
+      "premium-french-television-channel": "法國頂級電視頻道",
+      "french-digital-television-channel": "法國數位電視頻道",
+      "french-public-educational-television": "法國公共教育電視",
+      "french-commercial-television-network": "法國商業電視網",
+      "arte-television-channel": "Arte 電視頻道",
+      "french-children-s-television-channel": "法國兒童電視頻道",
+      "french-news-television-channel": "法國新聞電視頻道",
+      "french-news-and-talk-television-channel": "法國新聞談話電視頻道",
+      "french-public-news-television-channel": "法國公共新聞電視頻道",
+      "tv5monde-france-belgique-suisse-monaco-television-channel": "TV5Monde France Belgique Suisse Monaco 電視頻道",
+      "french-international-news-television-channel": "法國國際新聞電視頻道",
+      "france-24-in-english": "法國 24 英語頻道",
+      "france-24-in-french": "法國 24 法語頻道",
+      "20-minutes-tv-television-channel": "20 Minutes TV 電視頻道",
+      "french-parliamentary-television-channel": "法國國會電視頻道",
+      "le-figaro-idf-television-channel": "Le Figaro IDF 電視頻道",
+      "french-television-channel-for-series-and-films": "法國影集與電影電視頻道",
+      "french-general-entertainment-television-channel": "法國綜合娛樂電視頻道",
+      "french-television-channel": "法國電視頻道",
+      "french-sports-television-channel": "法國體育電視頻道",
+      "french-entertainment-television-channel": "法國娛樂電視頻道",
+      "french-documentary-television-channel": "法國紀錄片電視頻道",
+      "french-lifestyle-television-channel": "法國生活風格電視頻道",
+      "french-animation-television-channel": "法國動畫電視頻道",
+      "african-news-television-channel": "非洲新聞電視頻道",
+      "african-sports-television-channel": "非洲體育電視頻道",
+      "african-news-in-french": "法語非洲新聞",
+      "alpe-d-huez-tv-television-channel": "Alpe d’Huez TV 電視頻道",
+      "french-animal-documentary-channel": "法國動物紀錄片頻道",
+      "antenne-reunion-television-channel": "Antenne Réunion 電視頻道",
+      "french-business-news-channel": "法國商業新聞頻道",
+      "brionnais-tv-television-channel": "Brionnais TV 電視頻道",
+      "canal-32-television-channel": "Canal 32 電視頻道",
+      "cannes-lerins-tv-television-channel": "Cannes Lérins TV 電視頻道",
+      "dbm-tv-television-channel": "DBM TV 電視頻道",
+      "european-news-in-french": "法語歐洲新聞",
+      "fashiontv-paris-l-original-television-channel": "FashionTV Paris L'Original 電視頻道",
+      "french-video-game-television-channel": "法國電玩電視頻道",
+      "handicap-tv-france-television-channel": "HANDICAP TV France 電視頻道",
+      "iltv-television-channel": "ILTV 電視頻道",
+      "french-catholic-television-channel": "法國天主教電視頻道",
+      "littoral-fm-television-channel": "Littoral FM 電視頻道",
+      "mdl-television-channel": "MDL 電視頻道",
+      "classical-music-television-channel": "古典音樂電視頻道",
+      "monte-carlo-digital-television-television-channel": "Monte Carlo Digital Television 電視頻道",
+      "music-television-channel": "音樂電視頻道",
+      "myzen-tv-television-channel": "MyZen TV 電視頻道",
+      "novo19-television-channel": "NOVO19 電視頻道",
+      "p2m-tv-television-channel": "P2M TV 電視頻道",
+      "entertainment-television-channel": "娛樂電視頻道",
+      "puissance-tv-television-channel": "Puissance TV 電視頻道",
+      "travel-and-adventure-television-channel": "旅遊與冒險電視頻道",
+      "tv7-colmar-television-channel": "TV7 Colmar 電視頻道",
+      "viamatele-television-channel": "ViàMatélé 電視頻道",
+      "viatelepaese-television-channel": "viàTéléPaese 電視頻道"
+    }
+  },
+  "tv": {
+    "liveBadge": "直播",
+    "panelCount": "{{count}} 個頻道",
+    "panelCountPlural": "{{count}} 個頻道"
+  },
+  "radio": {
+    "liveBadge": "直播"
+  }
+}

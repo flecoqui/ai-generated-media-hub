@@ -1,0 +1,20 @@
+{
+  "contentTitle": "Photo Collections",
+  "contentImage": "/content/images/photos.svg",
+  "mediaItemList": [
+    {
+      "type": "folder",
+      "title": "Landscapes",
+      "description": "Mountains, forests, and oceans",
+      "url": "/content/photos/landscapes/content.json",
+      "imageUrl": "/content/images/photos.svg"
+    },
+    {
+      "type": "folder",
+      "title": "City Life",
+      "description": "Architectural highlights from major cities",
+      "url": "/content/photos/city/content.json",
+      "imageUrl": "/content/images/photos.svg"
+    }
+  ]
+}

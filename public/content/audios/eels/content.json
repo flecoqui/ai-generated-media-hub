@@ -1,0 +1,13 @@
+{
+  "contentTitle": "Eels Discography",
+  "contentImage": "/content/images/audios.svg",
+  "mediaItemList": [
+    {
+      "type": "folder",
+      "title": "Beautiful Freak",
+      "description": "1996 breakout album",
+      "url": "/content/audios/eels/beautiful-freak/content.json",
+      "imageUrl": "/content/images/audios.svg"
+    }
+  ]
+}

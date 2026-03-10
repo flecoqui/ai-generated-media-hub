@@ -1,0 +1,22 @@
+{
+  "contentTitle": "Fisherman's Woman",
+  "contentImage": "/content/media/audios/Emiliana Torrini-Fisherman's Woman.jpg",
+  "mediaItemList": [
+    {
+      "type": "audio",
+      "title": "Nothing Brings Me Down",
+      "description": "Warm acoustic opener",
+      "duration": "03:46",
+      "url": "/content/media/audios/01-Emiliana Torrini-Fisherman's Woman-Nothing Brings Me Down.m4a",
+      "imageUrl": "/content/media/audios/Emiliana Torrini-Fisherman's Woman.jpg"
+    },
+    {
+      "type": "audio",
+      "title": "Sunny Road",
+      "description": "Gentle love song rendition",
+      "duration": "03:46",
+      "url": "/content/media/audios/01-Emiliana Torrini-Fisherman's Woman-Nothing Brings Me Down.m4a",
+      "imageUrl": "/content/media/audios/Emiliana Torrini-Fisherman's Woman.jpg"
+    }
+  ]
+}

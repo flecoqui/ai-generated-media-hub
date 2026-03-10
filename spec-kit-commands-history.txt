@@ -1,0 +1,181 @@
+
+specify init <PROJECT_NAME>
+
+Select 
+ Copilot
+ bash
+
+
+specify check
+
+
+
+
+✅ 1. Create a new empty repo on GitHub
+
+Go to https://github.com/new
+Do not initialize with README, .gitignore, or license (to avoid conflicts).
+
+✅ 3. Add all files and commit
+
+
+git add .
+git commit -m "Initial commit"
+
+✅ 4. Add the new remote
+
+git remote add origin https://github.com/<USERNAME>/<REPO>.git
+git push --set-upstream origin main
+  git config --global user.email "flecoqui@microsoft.com"
+  git config --global user.name "Frederic Le Coquil"
+
+1. /speckit.constitution Fill the constitution with the bare minimum requirements for a static web app 
+
+GPT5 Codex
+2.  /speckit.specify  I am building a modern media hub web site able to play: 
+- photos supporting jpg and png format
+- audio content supporting mp3,flac and aac format
+- video on demand content supporting mp4 format (H.264 and H.265 codec)
+- radio content from live audio stream on Internet 
+- tv channel content from live video streams on Internet
+From the Home page, the user have access to photos, audios, videos, radios and TV channels through either a top bar menu or burger menu.
+The Web site is based on a tree hierarchy with 5 main folders:
+- photos
+- audios
+- videos
+- radios
+- tvchannels
+Under each main folders, you can have several subfolders
+Under each folder and subfolders there are at least 2 files
+- content.jpg which is the logo associated with the folder it could be a picture (photos), an album art (audios), an artist picture (audios, videos), a video genre (videos)  
+- content.json which is a json file containing the title of the of the current folder (attribute: contentTitle), a link to the content.jpg above (attribute: contentImage), a list of mediaItems available from this folder (attribute: mediaItemList). A media item is defined with the following attributes:
+ - type: folder, photo, audio, video, radio, tvchannel
+ - title: media title
+ - description (optional): media description
+ - duration (optional): for audio and video content, 
+ - url: https url to the audio content (mp3, flac, aac) or to the photo (png,jpg) or to video (mp4), or to a file content.json file in a folder for folder type. 
+ - imageUrl: https url to the logo associated to the content (album art, artist picture for audio, genre image for video, pictures, ...)
+When the application navigate to a subfolder, it opens the file content.json and displays on the page each media item (folder, photos, audios, videos, radios, tvchannels) using the imageUrl if available.
+The folder panel contains the poster (image associated with imageUrl) a button open to navigate to this folder.
+The photo panel contains the poster (image associated with imageUrl if exists or with Url as it's a photo content) a button open to display the photo in full screen. When the photo is displayed in fullscreen, there is a carousel to navigate to next photo in the folder or the previous photo in the folder.
+The audio panel contains the poster (image associated with imageUrl) a button play to play audio content, a button pause to pause audio, a button stop to stop the audio play back, a download button to download audio file. Moreover, a progress bar is displayed while playing the audio, the duration of the audio track is also displayed.
+The video panel contains the poster (image associated with imageUrl) a button play to play video content, a button pause to pause video, a button stop to stop the video play back, a download button to download video file. Moreover, a progress bar is displayed while playing the video, the duration of the video file is also displayed. At least fullscreen button is displayed to switch to fullscreen mode while playing the video.
+The radio panel contains the poster (image associated with imageUrl) a button play to play radio content, a button pause to pause radio, a button stop to stop the radio play back.
+The tvchannel panel contains the poster (image associated with imageUrl) a button play to play tvchannel content, a button pause to pause tvchannel, a button stop to stop the tvchannel play back. At least fullscreen button is displayed to switch to fullscreen mode while playing the tvchannel.
+We will use mock data when running the web site.
+We should have 20 pictures into 5 subfolders, 10 radios, 50 audios organized in the several subfolders with the following hierarchy: artist/album/songs, 50 videos organized in the several subfolders with the following hierarchy: genre/movies, 10 Tv channels.
+You will find sample photo files in the repository under content/media/photos
+You will find sample audio files and albumart files in the repository under content/media/audios
+You will find sample video files and poster files in the repository under content/media/videos
+You will find sample radio urls in the repository in file content/media/radios/radios.txt
+You will find sample radio logo in the repository under content/media/radios/
+You will find sample tvchannels urls in the repository in file content/media/tvchannels/tvchannels.txt
+You will find sample tvchannels logo in the repository under content/media/tvchannels/
+
+Regarding the user interface, could you check the screenshots of some pages in the repository under content/pages (details below). Use those screenshots to design the UI of the application.
+
+home.png: Home page
+music-home.png: Music Home page with all the artists 
+music-album-page.png: Music Artist Home Page with all the albums from the sam eartist
+music-track-page.png: Music Home Album page with all the tracks in this album
+music-track-play-page.png: Music track play back page
+photo-home.png: Photo Home page with all the group of photos
+photo-group-photo.png: Photo Group page with all the group of photos
+photo-play.png: Photo play back page
+radio-home.png: Radio home page
+radio-play.png: Radio play back page
+video-home.png: Video home page
+video-play.png: Video play back page
+
+Moreover, the UI will support only blue buttons on every page.
+For the play back buttons including text like 'Play', 'Watch Live', 'Pause', 'Resume', 'Stop', 'Download', 'Fullscreen', 'Live', use icons instead of text. 
+For the different home page (radio, tv channels, music, photo, video) all the element to navigate to the subpage must have the same size to provide a consistent user experience.
+
+When the application is ready and tested locally, could you deploy the application on an Azure Storage Account using a az cli script and bicep file.
+The script will support three input parameters: ResourceGroupName, Location and StorageAccountName.
+
+Deployment automation
+---------------------
+Prerequisites:
+- Node.js 18 LTS and npm 10+
+- Azure CLI 2.60+ with `az login` completed for the target subscription
+- Bicep CLI support via `az bicep install` or standalone installation
+
+Build artifacts:
+```
+npm run build
+```
+
+Build command emits `/out` because `next.config.mjs` sets `output: 'export'`.
+
+Run the deployment script directly:
+```
+./scripts/deploy/deploy.sh \
+  --resource-group <ResourceGroupName> \
+  --location <AzureRegion> \
+  --storage-account <StorageAccountName>
+```
+
+Or via npm for convenience:
+```
+npm run deploy:azure -- \
+  --resource-group <ResourceGroupName> \
+  --location <AzureRegion> \
+  --storage-account <StorageAccountName>
+```
+
+Optional flags:
+- `--skip-build` reuses an existing `out/` directory
+- `--skip-media` omits uploading `public/content`
+- `--dry-run` validates prerequisites and parameters without provisioning
+
+Notes:
+- The script creates the resource group automatically when it does not already exist.
+- If the resource group exists in another region, the script reuses that location.
+- Storage account names are globally unique; choose a name not used in any subscription.
+- The script attempts to grant the signed-in identity the **Storage Blob Data Contributor** role on
+  the target storage account; if assignment fails, grant it manually before retrying.
+
+Verification steps:
+1. Review the deployment summary printed at the end of the run.
+2. Open the emitted endpoint URL in a browser and spot-check media sections.
+3. Optionally confirm blob counts with `az storage blob list --container-name '$web' --account-name <StorageAccountName>`.
+
+Create the following user stories:
+
+1. Application navigation between home page and subfolder pages
+2. Photo content display and navigation
+3. Audio content play back
+4. Video content play back
+5. Radio content play back
+6. TV channel content play back
+7. Deployment on Azure Storage Account using az cli script and bicep file
+
+/speckit.plan I am going to use the latest version of bootstrap and Next.js with static site configuration, no databases - data is embedded in the content of the mock in the content.json files present in each subfolder. The Site is responsive and ready for mobile.
+/speckit.tasks break this into tasks
+/specific.implement the tasks for the user story 1
+/specific.implement the tasks for the user story 2
+/specific.implement the tasks for the user story 3
+/specific.implement the tasks for the user story 4
+/specific.implement the tasks for the user story 5
+/specific.implement the tasks for the user story 6
+
+
+/specific.specify could you add a new user story to support the following languages in the application: English, French, German, Italian, Spanish, Portuguese, Chinese traditional, Japanese, Korean, Tamoul, Georgian. In the same user story, could you add the support of the following UI themes: blue, green, grey, orange, purple. When the user will select a theme all the color button will change in the application.
+In the same user story, you will add a settings menu where the user could select the UI theme (blue, green, grey, orange, purple) and select the current language (English, French, German, Italian, Spanish, Portuguese, Chinese traditional, Japanese, Korean, Tamoul, Georgian).
+/speckit.plan Could you update the plan with the new user story?
+/speckit.tasks Could you create the new tasks associated with the new user story?
+/specific.implement could you implement user story 8 – Global Settings & Localization
+/specific.implement  could you implement the US6 with the support mpeg-dash and hls live tv player 
+
+/specific.implement the tasks for the user story 7
+/specific.implement instead of using the file content/media/tvchannels/tvchannels.txt to create the channel map, could you use the file content/media/tvchannels/main.m3u to create the new channel map. Based on the information in the main.m3u try to get at the best guess:
+- channel name
+- channel url (hls or mpeg dash)
+- the channel logo download from the internet
+then update the file public/content/tvchannels/content.json with the new channel map using the same order as in the main.m3u file.
+
+
+/speckit.plan Could you prepare the plan for user story US7 (Cloud deployment)?
+/speckit.tasks Could you create the new tasks associated with the user story US7 (Cloud deployment)?
+/speckit.implement Could you implement the tasks associated  with the user story US7 (Cloud deployment)?

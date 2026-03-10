@@ -1,0 +1,20 @@
+{
+  "contentTitle": "City Life",
+  "contentImage": "/content/images/photos.svg",
+  "mediaItemList": [
+    {
+      "type": "photo",
+      "title": "Harbor Lights",
+      "description": "Evening glow over a seaside town",
+      "url": "/content/media/photos/AGISTRI.jpg",
+      "imageUrl": "/content/media/photos/AGISTRI.jpg"
+    },
+    {
+      "type": "photo",
+      "title": "Coastal Promenade",
+      "description": "Sun-seekers on the waterfront boulevard",
+      "url": "/content/media/photos/BEACH.jpg",
+      "imageUrl": "/content/media/photos/BEACH.jpg"
+    }
+  ]
+}

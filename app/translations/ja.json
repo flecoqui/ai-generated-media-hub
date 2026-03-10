@@ -1,0 +1,259 @@
+{
+  "app": {
+    "brand": "MediaHub",
+    "footer": "© {{year}} MediaHub. 無断転載を禁じます。"
+  },
+  "navigation": {
+    "open": "ナビゲーションを開く",
+    "close": "ナビゲーションを閉じる",
+    "explore": "さがす",
+    "settings": "設定"
+  },
+  "settings": {
+    "title": "体験をカスタマイズ",
+    "themeLabel": "テーマ",
+    "themeDescription": "ボタンやハイライトに使うアクセントカラーを選択します。",
+    "languageLabel": "言語",
+    "languageDescription": "インターフェイスの言語を選択します。",
+    "themes": {
+      "blue": "ブルー",
+      "green": "グリーン",
+      "grey": "グレー",
+      "orange": "オレンジ",
+      "purple": "パープル"
+    }
+  },
+  "categories": {
+    "photos": "写真",
+    "audios": "オーディオ",
+    "videos": "ビデオ",
+    "radios": "ラジオ",
+    "tvchannels": "テレビチャンネル",
+    "pages": "ページ"
+  },
+  "media": {
+    "gridAria": "「{{heading}}」のメディアグリッド"
+  },
+  "languages": {
+    "en": "英語",
+    "fr": "フランス語",
+    "de": "ドイツ語",
+    "it": "イタリア語",
+    "es": "スペイン語",
+    "pt": "ポルトガル語",
+    "nl": "オランダ語",
+    "zh-Hant": "繁体字中国語",
+    "ja": "日本語",
+    "ko": "韓国語",
+    "ta": "タミル語",
+    "sv": "スウェーデン語",
+    "ka": "ジョージア語"
+  },
+  "buttons": {
+    "open": "{{title}}を開く",
+    "play": "再生",
+    "pause": "一時停止",
+    "stop": "停止",
+    "download": "ダウンロード",
+    "fullscreenEnter": "全画面表示",
+    "fullscreenExit": "全画面表示を終了",
+    "next": "次へ",
+    "previous": "前へ",
+    "close": "閉じる"
+  },
+  "status": {
+    "audio": {
+      "idle": "再生の準備完了",
+      "loading": "オーディオを読み込み中…",
+      "playing": "再生中",
+      "paused": "一時停止中",
+      "stopped": "停止しました",
+      "ended": "再生が終了しました",
+      "error": "再生エラー"
+    },
+    "video": {
+      "idle": "再生の準備完了",
+      "loading": "ビデオを読み込み中…",
+      "playing": "再生中",
+      "paused": "一時停止中",
+      "stopped": "停止しました",
+      "ended": "再生が終了しました",
+      "error": "再生エラー"
+    },
+    "radio": {
+      "idle": "配信の準備完了",
+      "loading": "接続中…",
+      "playing": "ライブ",
+      "paused": "一時停止中",
+      "stopped": "停止しました",
+      "error": "配信を利用できません"
+    },
+    "tv": {
+      "idle": "配信の準備完了",
+      "loading": "接続中…",
+      "playing": "ライブ配信",
+      "paused": "一時停止中",
+      "stopped": "停止しました",
+      "error": "配信を利用できません"
+    }
+  },
+  "photoViewer": {
+    "close": "フォトビューアを閉じる",
+    "next": "次の写真を見る",
+    "previous": "前の写真を見る",
+    "position": "{{current}} / {{total}}",
+    "dialog": "{{title}}ビューア",
+    "enterFullscreen": "全画面表示にする",
+    "exitFullscreen": "全画面表示を終了する"
+  },
+  "home": {
+    "heading": "メディアを探索",
+    "subtitle": "メディアの旅を始めましょう",
+    "categories": {
+      "photos": {
+        "description": "厳選された写真コレクションを閲覧する"
+      },
+      "audios": {
+        "description": "アーティスト・アルバム・トラックを探索する"
+      },
+      "videos": {
+        "description": "オンデマンドの映画や番組に没入する"
+      },
+      "radios": {
+        "description": "ライブのラジオ局を聴く"
+      },
+      "tvchannels": {
+        "description": "ライブTVストリームを視聴する"
+      },
+      "pages": {
+        "description": "UIモックアップやレイアウトをプレビューする"
+      }
+    }
+  },
+  "photos": {
+    "heading": "写真コレクション",
+    "gridSubtitle": "写真コレクションを選択",
+    "galleryHeading": "注目の写真",
+    "descriptions": {
+      "mountains-forests-and-oceans": "山々と森、そして海",
+      "architectural-highlights-from-major-cities": "主要都市の建築ハイライト",
+      "evening-glow-over-a-seaside-town": "海辺の街を染める夕暮れの光",
+      "sun-seekers-on-the-waterfront-boulevard": "海辺の遊歩道で日差しを楽しむ人々"
+    }
+  },
+  "audios": {
+    "heading": "オーディオを探索",
+    "gridSubtitle": "アーティストまたはアルバムを選択",
+    "descriptions": {
+      "alternative-rock-favorites": "オルタナティブ・ロックの名曲",
+      "icelandic-folk-pop-moods": "アイスランドのフォークポップのムード",
+      "electric-jazz-explorations": "エレクトリック・ジャズの探求",
+      "bbc-radio-1-session-recording": "BBC Radio 1 セッション録音",
+      "unplugged-reinterpretation": "アンプラグドによる再解釈",
+      "warm-acoustic-opener": "温かみのあるアコースティックなオープナー",
+      "gentle-love-song-rendition": "穏やかなラブソングの演奏",
+      "title-track-with-marcus-miller": "マーカス・ミラーとのタイトル曲",
+      "atmospheric-album-closer": "アルバムを締めくくる空気感あるナンバー"
+    }
+  },
+  "radios": {
+    "heading": "ライブラジオ局",
+    "gridSubtitle": "ラジオカテゴリを選択",
+    "descriptions": {
+      "france-inter": "ニュース、トーク、エンターテインメント",
+      "france-info": "24時間365日のニュースと分析",
+      "fip": "多彩な音楽ミックス",
+      "france-culture": "文化、哲学、インタビュー",
+      "france-musique": "クラシックとジャズの番組",
+      "rmc": "クラシックとジャズの番組",
+      "europe1": "クラシックとジャズの番組",
+      "rtl": "クラシックとジャズの番組",
+      "france-bleu-armorique": "ニュース、トーク、エンターテインメント",
+      "radio-bonheur": "ニュース、トーク、エンターテインメント"
+    }
+  },
+  "videos": {
+    "heading": "注目のビデオジャンル",
+    "gridSubtitle": "ビデオコレクションを選択",
+    "descriptions": {
+      "character-driven-storytelling": "キャラクター重視の物語",
+      "real-world-perspectives": "現実世界の視点",
+      "a-family-saga-set-in-icy-frontiers": "氷の辺境を舞台にした家族のサーガ",
+      "urban-lives-colliding-in-neon-skylines": "ネオンが輝く都市で交錯する人生",
+      "tracking-climate-change-through-the-tides": "潮の満ち引きで追う気候変動",
+      "extended-interviews-with-marine-researchers": "海洋研究者へのロングインタビュー"
+    }
+  },
+  "tvchannels": {
+    "heading": "ライブTVチャンネル",
+    "gridSubtitle": "チャンネルカテゴリを選択",
+    "descriptions": {
+      "leading-french-television-network": "フランスを代表するテレビネットワーク",
+      "french-public-television-service": "フランスの公共テレビサービス",
+      "french-regional-public-television": "フランスの地域公共テレビ",
+      "premium-french-television-channel": "フランスのプレミアムテレビチャンネル",
+      "french-digital-television-channel": "フランスのデジタルテレビチャンネル",
+      "french-public-educational-television": "フランスの公共教育テレビ",
+      "french-commercial-television-network": "フランスの商業テレビネットワーク",
+      "arte-television-channel": "テレビチャンネル Arte",
+      "french-children-s-television-channel": "フランスの子ども向けテレビチャンネル",
+      "french-news-television-channel": "フランスのニュース専門チャンネル",
+      "french-news-and-talk-television-channel": "フランスのニュース＆トークチャンネル",
+      "french-public-news-television-channel": "フランスの公共ニュースチャンネル",
+      "tv5monde-france-belgique-suisse-monaco-television-channel": "TV5Monde France Belgique Suisse Monaco チャンネル",
+      "french-international-news-television-channel": "フランスの国際ニュースチャンネル",
+      "france-24-in-english": "France 24（英語）",
+      "france-24-in-french": "France 24（フランス語）",
+      "20-minutes-tv-television-channel": "20 Minutes TV チャンネル",
+      "french-parliamentary-television-channel": "フランスの国会テレビチャンネル",
+      "le-figaro-idf-television-channel": "Le Figaro IDF テレビチャンネル",
+      "french-television-channel-for-series-and-films": "ドラマと映画のフランステレビチャンネル",
+      "french-general-entertainment-television-channel": "フランスの総合エンタメチャンネル",
+      "french-television-channel": "フランスのテレビチャンネル",
+      "french-sports-television-channel": "フランスのスポーツチャンネル",
+      "french-entertainment-television-channel": "フランスのエンタメチャンネル",
+      "french-documentary-television-channel": "フランスのドキュメンタリーチャンネル",
+      "french-lifestyle-television-channel": "フランスのライフスタイルチャンネル",
+      "french-animation-television-channel": "フランスのアニメーションチャンネル",
+      "african-news-television-channel": "アフリカのニュースチャンネル",
+      "african-sports-television-channel": "アフリカのスポーツチャンネル",
+      "african-news-in-french": "フランス語によるアフリカニュース",
+      "alpe-d-huez-tv-television-channel": "Alpe d’Huez TV チャンネル",
+      "french-animal-documentary-channel": "フランスの動物ドキュメンタリーチャンネル",
+      "antenne-reunion-television-channel": "Antenne Réunion チャンネル",
+      "french-business-news-channel": "フランスのビジネスニュースチャンネル",
+      "brionnais-tv-television-channel": "Brionnais TV チャンネル",
+      "canal-32-television-channel": "Canal 32 チャンネル",
+      "cannes-lerins-tv-television-channel": "Cannes Lérins TV チャンネル",
+      "dbm-tv-television-channel": "DBM TV チャンネル",
+      "european-news-in-french": "フランス語によるヨーロッパニュース",
+      "fashiontv-paris-l-original-television-channel": "FashionTV Paris L'Original チャンネル",
+      "french-video-game-television-channel": "フランスのゲーム専門チャンネル",
+      "handicap-tv-france-television-channel": "HANDICAP TV France チャンネル",
+      "iltv-television-channel": "ILTV チャンネル",
+      "french-catholic-television-channel": "フランスのカトリック系テレビチャンネル",
+      "littoral-fm-television-channel": "Littoral FM チャンネル",
+      "mdl-television-channel": "MDL チャンネル",
+      "classical-music-television-channel": "クラシック音楽専門チャンネル",
+      "monte-carlo-digital-television-television-channel": "Monte Carlo Digital Television チャンネル",
+      "music-television-channel": "音楽専門チャンネル",
+      "myzen-tv-television-channel": "MyZen TV チャンネル",
+      "novo19-television-channel": "NOVO19 チャンネル",
+      "p2m-tv-television-channel": "P2M TV チャンネル",
+      "entertainment-television-channel": "エンタメ専門チャンネル",
+      "puissance-tv-television-channel": "Puissance TV チャンネル",
+      "travel-and-adventure-television-channel": "旅行と冒険のテレビチャンネル",
+      "tv7-colmar-television-channel": "TV7 Colmar チャンネル",
+      "viamatele-television-channel": "ViàMatélé チャンネル",
+      "viatelepaese-television-channel": "viàTéléPaese チャンネル"
+    }
+  },
+  "tv": {
+    "liveBadge": "ライブ配信",
+    "panelCount": "チャンネル{{count}}件",
+    "panelCountPlural": "チャンネル{{count}}件"
+  },
+  "radio": {
+    "liveBadge": "ライブ"
+  }
+}

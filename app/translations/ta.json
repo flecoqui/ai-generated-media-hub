@@ -1,0 +1,259 @@
+{
+  "app": {
+    "brand": "MediaHub",
+    "footer": "© {{year}} MediaHub. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை."
+  },
+  "navigation": {
+    "open": "வழிசெலுத்தலை திற",
+    "close": "வழிசெலுத்தலை மூடு",
+    "explore": "ஆராய்க",
+    "settings": "அமைப்புகள்"
+  },
+  "settings": {
+    "title": "அனுபவத்தை மாற்றிக்கொள்ளுங்கள்",
+    "themeLabel": "தீம்",
+    "themeDescription": "பட்டன்கள் மற்றும் வலியுறுத்தல்களுக்கு பயன்படுத்தப்படும் நிறத்தைத் தேர்வு செய்யவும்.",
+    "languageLabel": "மொழி",
+    "languageDescription": "இணைமுக மொழியைத் தேர்வு செய்யவும்.",
+    "themes": {
+      "blue": "நீலம்",
+      "green": "பச்சை",
+      "grey": "சாம்பல்",
+      "orange": "ஆரஞ்சு",
+      "purple": "ஊதா"
+    }
+  },
+  "categories": {
+    "photos": "புகைப்படங்கள்",
+    "audios": "ஆடியோ",
+    "videos": "வீடியோ",
+    "radios": "ரேடியோ",
+    "tvchannels": "டிவி சேனல்கள்",
+    "pages": "பக்கங்கள்"
+  },
+  "media": {
+    "gridAria": "{{heading}} ஊடக கட்டம்"
+  },
+  "languages": {
+    "en": "ஆங்கிலம்",
+    "fr": "பிரெஞ்சு",
+    "de": "ஜெர்மன்",
+    "it": "இத்தாலிய",
+    "es": "ஸ்பானிய",
+    "pt": "போர்ச்சுகீஸ்",
+    "nl": "டச்சு",
+    "zh-Hant": "பாரம்பரிய சீனம்",
+    "ja": "ஜப்பானியம்",
+    "ko": "கொரியன்",
+    "ta": "தமிழ்",
+    "sv": "ஸ்வீடிஷ்",
+    "ka": "ஜார்ஜிய"
+  },
+  "buttons": {
+    "open": "{{title}} திற",
+    "play": "இயக்கு",
+    "pause": "இடைநிறுத்து",
+    "stop": "நிறுத்து",
+    "download": "பதிவிறக்கு",
+    "fullscreenEnter": "முழுத்திரைக்கு செல்",
+    "fullscreenExit": "முழுத்திரையை விட்டு வெளியேறு",
+    "next": "அடுத்தது",
+    "previous": "முந்தியது",
+    "close": "மூடு"
+  },
+  "status": {
+    "audio": {
+      "idle": "இயக்கத் தயார்",
+      "loading": "ஆடியோ ஏற்றப்படுகிறது…",
+      "playing": "இயக்கப்படுகிறது",
+      "paused": "இடைநிறுத்தப்பட்டுள்ளது",
+      "stopped": "நிறுத்தப்பட்டது",
+      "ended": "இயக்கம் முடிந்தது",
+      "error": "இயக்க பிழை"
+    },
+    "video": {
+      "idle": "இயக்கத் தயார்",
+      "loading": "வீடியோ ஏற்றப்படுகிறது…",
+      "playing": "இயக்கப்படுகிறது",
+      "paused": "இடைநிறுத்தப்பட்டுள்ளது",
+      "stopped": "நிறுத்தப்பட்டது",
+      "ended": "இயக்கம் முடிந்தது",
+      "error": "இயக்க பிழை"
+    },
+    "radio": {
+      "idle": "ஒளிபரப்பத் தயார்",
+      "loading": "இணைக்கப்படுகிறது…",
+      "playing": "நேரடி",
+      "paused": "இடைநிறுத்தப்பட்டது",
+      "stopped": "நிறுத்தப்பட்டது",
+      "error": "ஒளிபரப்பு கிடைக்கவில்லை"
+    },
+    "tv": {
+      "idle": "ஒளிபரப்பத் தயார்",
+      "loading": "இணைக்கப்படுகிறது…",
+      "playing": "நேரடி",
+      "paused": "இடைநிறுத்தப்பட்டது",
+      "stopped": "நிறுத்தப்பட்டது",
+      "error": "ஒளிபரப்பு கிடைக்கவில்லை"
+    }
+  },
+  "photoViewer": {
+    "close": "புகைப்பட காட்சி மூடு",
+    "next": "அடுத்த புகைப்படத்தை பார்க்க",
+    "previous": "முந்தைய புகைப்படத்தை பார்க்க",
+    "position": "{{current}} / {{total}}",
+    "dialog": "{{title}} காட்சி",
+    "enterFullscreen": "முழுத்திரைக்கு மாற்று",
+    "exitFullscreen": "முழுத்திரையை விட்டு வெளியேறு"
+  },
+  "home": {
+    "heading": "மீடியாவை ஆராய்க",
+    "subtitle": "உங்கள் மீடியா பயணத்தை தொடங்குங்கள்",
+    "categories": {
+      "photos": {
+        "description": "தேர்ந்தெடுக்கப்பட்ட புகைப்படத் தொகுப்புகளை உலாவுங்கள்"
+      },
+      "audios": {
+        "description": "கலைஞர்கள், ஆல்பங்கள் மற்றும் பாடல்களை ஆராய்க"
+      },
+      "videos": {
+        "description": "தேவைப்படி திரைப்படங்கள் மற்றும் நிகழ்ச்சிகளில் மூழ்குங்கள்"
+      },
+      "radios": {
+        "description": "நேரடி வானொலி நிலையங்களை கேளுங்கள்"
+      },
+      "tvchannels": {
+        "description": "நேரடி டிவி ஒளிபரப்புகளை பாருங்கள்"
+      },
+      "pages": {
+        "description": "UI மாதிரிகள் மற்றும் வடிவமைப்புகளை முன்னோட்டமாக காண்க"
+      }
+    }
+  },
+  "photos": {
+    "heading": "புகைப்படத் தொகுப்புகள்",
+    "gridSubtitle": "ஒரு புகைப்படத் தொகுப்பைத் தேர்ந்தெடுக்கவும்",
+    "galleryHeading": "சிறப்பு புகைப்படங்கள்",
+    "descriptions": {
+      "mountains-forests-and-oceans": "மலைகள், காடுகள், மேலும் கடல்கள்",
+      "architectural-highlights-from-major-cities": "பெருநகரங்களின் கட்டிடக்கலையின் சிறப்புகள்",
+      "evening-glow-over-a-seaside-town": "கடற்கரை நகரைக் குளிரவைக்கும் மாலை ஒளி",
+      "sun-seekers-on-the-waterfront-boulevard": "நீர்த்தேவையின் நடைபாதையில் சூரியனை ரசிக்கும் மக்கள்"
+    }
+  },
+  "audios": {
+    "heading": "ஒலியை ஆராயுங்கள்",
+    "gridSubtitle": "ஒரு கலைஞர் அல்லது ஆல்பத்தைத் தேர்ந்தெடுக்கவும்",
+    "descriptions": {
+      "alternative-rock-favorites": "மாற்று ராக் சிறப்புத் தோடுகள்",
+      "icelandic-folk-pop-moods": "ஐஸ்லாந்து மக்கள்-பாப் உணர்வுகள்",
+      "electric-jazz-explorations": "மின்னணு ஜாஸ் ஆய்வுகள்",
+      "bbc-radio-1-session-recording": "BBC ரேடியோ 1 அமர்வு பதிவு",
+      "unplugged-reinterpretation": "அன்ப்ளக் செய்யப்பட்ட மறுபரிசிலனை",
+      "warm-acoustic-opener": "சூடான அக்கூஸ்டிக் தொடக்கம்",
+      "gentle-love-song-rendition": "மென்மையான காதல் பாடல் வழங்கல்",
+      "title-track-with-marcus-miller": "மார்கஸ் மில்லருடன் தலைப்பு பாடல்",
+      "atmospheric-album-closer": "மூடுபனியான ஆல்பம் நிறைவு"
+    }
+  },
+  "radios": {
+    "heading": "நேரடி வானொலி நிலையங்கள்",
+    "gridSubtitle": "ஒரு வானொலி வகையைத் தேர்ந்தெடுக்கவும்",
+    "descriptions": {
+      "france-inter": "செய்தி, உரையாடல் மற்றும் பொழுதுபோக்கு",
+      "france-info": "24/7 செய்திகள் மற்றும் பகுப்பாய்வு",
+      "fip": "பல்துறை இசை கலவை",
+      "france-culture": "கலாச்சாரம், தத்துவம் மற்றும் நேர்காணல்கள்",
+      "france-musique": "சாதாரண மற்றும் ஜாஸ் நிகழ்ச்சிகள்",
+      "rmc": "சாதாரண மற்றும் ஜாஸ் நிகழ்ச்சிகள்",
+      "europe1": "சாதாரண மற்றும் ஜாஸ் நிகழ்ச்சிகள்",
+      "rtl": "சாதாரண மற்றும் ஜாஸ் நிகழ்ச்சிகள்",
+      "france-bleu-armorique": "செய்தி, உரையாடல் மற்றும் பொழுதுபோக்கு",
+      "radio-bonheur": "செய்தி, உரையாடல் மற்றும் பொழுதுபோக்கு"
+    }
+  },
+  "videos": {
+    "heading": "சிறப்பு வீடியோ வகைகள்",
+    "gridSubtitle": "ஒரு வீடியோத் தொகுப்பைத் தேர்ந்தெடுக்கவும்",
+    "descriptions": {
+      "character-driven-storytelling": "பாத்திரங்களை மையமாகக் கொண்ட கதை சொல்லல்",
+      "real-world-perspectives": "உண்மை உலக பார்வைகள்",
+      "a-family-saga-set-in-icy-frontiers": "உறைந்த எல்லைகளை அமைந்த குடும்ப காவியம்",
+      "urban-lives-colliding-in-neon-skylines": "நியான் வானோட்டத்தில் மோதும் நகர வாழ்க்கைகள்",
+      "tracking-climate-change-through-the-tides": "அலைகள் வழியாக காலநிலை மாற்றத்தை கண்காணித்தல்",
+      "extended-interviews-with-marine-researchers": "கடல் ஆராய்ச்சியாளர்களுடன் நீளமான நேர்காணல்கள்"
+    }
+  },
+  "tvchannels": {
+    "heading": "நேரடி தொலைக்காட்சி சேனல்கள்",
+    "gridSubtitle": "ஒரு சேனல் வகையைத் தேர்ந்தெடுக்கவும்",
+    "descriptions": {
+      "leading-french-television-network": "பிரான்சின் முன்னணி தொலைக்காட்சி வலைப்பின்னல்",
+      "french-public-television-service": "பிரான்ஸ் பொது தொலைக்காட்சி சேவை",
+      "french-regional-public-television": "பிரான்ஸ் பிராந்திய பொது தொலைக்காட்சி",
+      "premium-french-television-channel": "பிரீமியம் பிரான்ஸ் தொலைக்காட்சி சேனல்",
+      "french-digital-television-channel": "பிரான்ஸ் டிஜிட்டல் தொலைக்காட்சி சேனல்",
+      "french-public-educational-television": "பிரான்ஸ் பொது கல்வி தொலைக்காட்சி",
+      "french-commercial-television-network": "பிரான்ஸ் வர்த்தக தொலைக்காட்சி வலைப்பின்னல்",
+      "arte-television-channel": "Arte தொலைக்காட்சி சேனல்",
+      "french-children-s-television-channel": "பிரான்ஸ் குழந்தைகள் தொலைக்காட்சி சேனல்",
+      "french-news-television-channel": "பிரான்ஸ் செய்தி தொலைக்காட்சி சேனல்",
+      "french-news-and-talk-television-channel": "பிரான்ஸ் செய்தி மற்றும் கலந்துரையாடல் தொலைக்காட்சி சேனல்",
+      "french-public-news-television-channel": "பிரான்ஸ் பொது செய்தி தொலைக்காட்சி சேனல்",
+      "tv5monde-france-belgique-suisse-monaco-television-channel": "TV5Monde France Belgique Suisse Monaco தொலைக்காட்சி சேனல்",
+      "french-international-news-television-channel": "பிரான்ஸ் உலக செய்தி தொலைக்காட்சி சேனல்",
+      "france-24-in-english": "France 24 (ஆங்கிலம்)",
+      "france-24-in-french": "France 24 (பிரெஞ்சு)",
+      "20-minutes-tv-television-channel": "20 Minutes TV தொலைக்காட்சி சேனல்",
+      "french-parliamentary-television-channel": "பிரான்ஸ் நாடாளுமன்ற தொலைக்காட்சி சேனல்",
+      "le-figaro-idf-television-channel": "Le Figaro IDF தொலைக்காட்சி சேனல்",
+      "french-television-channel-for-series-and-films": "தொடர்கள் மற்றும் திரைப்படங்களுக்கு பிரான்ஸ் தொலைக்காட்சி சேனல்",
+      "french-general-entertainment-television-channel": "பிரான்ஸ் முழுமையான பொழுதுபோக்கு தொலைக்காட்சி சேனல்",
+      "french-television-channel": "பிரான்ஸ் தொலைக்காட்சி சேனல்",
+      "french-sports-television-channel": "பிரான்ஸ் விளையாட்டு தொலைக்காட்சி சேனல்",
+      "french-entertainment-television-channel": "பிரான்ஸ் பொழுதுபோக்கு தொலைக்காட்சி சேனல்",
+      "french-documentary-television-channel": "பிரான்ஸ் ஆவணப்பட தொலைக்காட்சி சேனல்",
+      "french-lifestyle-television-channel": "பிரான்ஸ் வாழ்க்கை முறை தொலைக்காட்சி சேனல்",
+      "french-animation-television-channel": "பிரான்ஸ் கார்ட்டூன்/அனிமேஷன் தொலைக்காட்சி சேனல்",
+      "african-news-television-channel": "ஆப்பிரிக்க செய்தி தொலைக்காட்சி சேனல்",
+      "african-sports-television-channel": "ஆப்பிரிக்க விளையாட்டு தொலைக்காட்சி சேனல்",
+      "african-news-in-french": "பிரெஞ்சில் ஆப்பிரிக்க செய்திகள்",
+      "alpe-d-huez-tv-television-channel": "Alpe d’Huez TV தொலைக்காட்சி சேனல்",
+      "french-animal-documentary-channel": "பிரான்ஸ் விலங்கியல் ஆவணப்பட சேனல்",
+      "antenne-reunion-television-channel": "Antenne Réunion தொலைக்காட்சி சேனல்",
+      "french-business-news-channel": "பிரான்ஸ் வணிக செய்தி சேனல்",
+      "brionnais-tv-television-channel": "Brionnais TV தொலைக்காட்சி சேனல்",
+      "canal-32-television-channel": "Canal 32 தொலைக்காட்சி சேனல்",
+      "cannes-lerins-tv-television-channel": "Cannes Lérins TV தொலைக்காட்சி சேனல்",
+      "dbm-tv-television-channel": "DBM TV தொலைக்காட்சி சேனல்",
+      "european-news-in-french": "பிரெஞ்சில் ஐரோப்பிய செய்திகள்",
+      "fashiontv-paris-l-original-television-channel": "FashionTV Paris L'Original தொலைக்காட்சி சேனல்",
+      "french-video-game-television-channel": "பிரான்ஸ் வீடியோ게임 தொலைக்காட்சி சேனல்",
+      "handicap-tv-france-television-channel": "HANDICAP TV France தொலைக்காட்சி சேனல்",
+      "iltv-television-channel": "ILTV தொலைக்காட்சி சேனல்",
+      "french-catholic-television-channel": "பிரான்ஸ் கத்தோலிக்க தொலைக்காட்சி சேனல்",
+      "littoral-fm-television-channel": "Littoral FM தொலைக்காட்சி சேனல்",
+      "mdl-television-channel": "MDL தொலைக்காட்சி சேனல்",
+      "classical-music-television-channel": "சாசிரிய இசை தொலைக்காட்சி சேனல்",
+      "monte-carlo-digital-television-television-channel": "Monte Carlo Digital Television தொலைக்காட்சி சேனல்",
+      "music-television-channel": "இசை தொலைக்காட்சி சேனல்",
+      "myzen-tv-television-channel": "MyZen TV தொலைக்காட்சி சேனல்",
+      "novo19-television-channel": "NOVO19 தொலைக்காட்சி சேனல்",
+      "p2m-tv-television-channel": "P2M TV தொலைக்காட்சி சேனல்",
+      "entertainment-television-channel": "பொழுதுபோக்கு தொலைக்காட்சி சேனல்",
+      "puissance-tv-television-channel": "Puissance TV தொலைக்காட்சி சேனல்",
+      "travel-and-adventure-television-channel": "பயணம் மற்றும் சாகச தொலைக்காட்சி சேனல்",
+      "tv7-colmar-television-channel": "TV7 Colmar தொலைக்காட்சி சேனல்",
+      "viamatele-television-channel": "ViàMatélé தொலைக்காட்சி சேனல்",
+      "viatelepaese-television-channel": "viàTéléPaese தொலைக்காட்சி சேனல்"
+    }
+  },
+  "tv": {
+    "liveBadge": "நேரடி ஒளிபரப்பு",
+    "panelCount": "{{count}} சேனல்",
+    "panelCountPlural": "{{count}} சேனல்கள்"
+  },
+  "radio": {
+    "liveBadge": "நேரடி"
+  }
+}

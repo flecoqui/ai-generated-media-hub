@@ -1,0 +1,22 @@
+{
+  "contentTitle": "Tutu",
+  "contentImage": "/content/media/audios/Miles Davis-Tutu.jpg",
+  "mediaItemList": [
+    {
+      "type": "audio",
+      "title": "Tutu",
+      "description": "Title track with Marcus Miller",
+      "duration": "05:15",
+      "url": "/content/media/audios/01-Miles Davis-Tutu-Tutu.m4a",
+      "imageUrl": "/content/media/audios/Miles Davis-Tutu.jpg"
+    },
+    {
+      "type": "audio",
+      "title": "Portia",
+      "description": "Atmospheric album closer",
+      "duration": "05:15",
+      "url": "/content/media/audios/01-Miles Davis-Tutu-Tutu.m4a",
+      "imageUrl": "/content/media/audios/Miles Davis-Tutu.jpg"
+    }
+  ]
+}

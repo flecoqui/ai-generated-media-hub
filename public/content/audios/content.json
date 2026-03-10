@@ -1,0 +1,27 @@
+{
+  "contentTitle": "Explore Audio",
+  "contentImage": "/content/images/audios.svg",
+  "mediaItemList": [
+    {
+      "type": "folder",
+      "title": "Eels",
+      "description": "Alternative rock favorites",
+      "url": "/content/audios/eels/content.json",
+      "imageUrl": "/content/images/audios.svg"
+    },
+    {
+      "type": "folder",
+      "title": "Emiliana Torrini",
+      "description": "Icelandic folk-pop moods",
+      "url": "/content/audios/emiliana-torrini/content.json",
+      "imageUrl": "/content/images/audios.svg"
+    },
+    {
+      "type": "folder",
+      "title": "Miles Davis",
+      "description": "Electric jazz explorations",
+      "url": "/content/audios/miles-davis/content.json",
+      "imageUrl": "/content/images/audios.svg"
+    }
+  ]
+}

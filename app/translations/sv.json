@@ -1,0 +1,259 @@
+{
+  "app": {
+    "brand": "MediaHub",
+    "footer": "© {{year}} MediaHub. Alla rättigheter förbehållna."
+  },
+  "navigation": {
+    "open": "Öppna navigering",
+    "close": "Stäng navigering",
+    "explore": "Utforska",
+    "settings": "Inställningar"
+  },
+  "settings": {
+    "title": "Anpassa upplevelsen",
+    "themeLabel": "Tema",
+    "themeDescription": "Välj accentfärgen som används för knappar och markeringar.",
+    "languageLabel": "Språk",
+    "languageDescription": "Välj gränssnittets språk.",
+    "themes": {
+      "blue": "Blå",
+      "green": "Grön",
+      "grey": "Grå",
+      "orange": "Orange",
+      "purple": "Lila"
+    }
+  },
+  "categories": {
+    "photos": "Foton",
+    "audios": "Ljud",
+    "videos": "Video",
+    "radios": "Radio",
+    "tvchannels": "TV-kanaler",
+    "pages": "Sidor"
+  },
+  "media": {
+    "gridAria": "Mediarutnät för {{heading}}"
+  },
+  "languages": {
+    "en": "Engelska",
+    "fr": "Franska",
+    "de": "Tyska",
+    "it": "Italienska",
+    "es": "Spanska",
+    "pt": "Portugisiska",
+    "nl": "Nederländska",
+    "zh-Hant": "Traditionell kinesiska",
+    "ja": "Japanska",
+    "ko": "Koreanska",
+    "ta": "Tamil",
+    "sv": "Svenska",
+    "ka": "Georgiska"
+  },
+  "buttons": {
+    "open": "Öppna {{title}}",
+    "play": "Spela upp",
+    "pause": "Pausa",
+    "stop": "Stoppa",
+    "download": "Ladda ned",
+    "fullscreenEnter": "Aktivera helskärm",
+    "fullscreenExit": "Avsluta helskärm",
+    "next": "Nästa",
+    "previous": "Föregående",
+    "close": "Stäng"
+  },
+  "status": {
+    "audio": {
+      "idle": "Redo att spela upp",
+      "loading": "Ljudet laddas…",
+      "playing": "Spelas upp",
+      "paused": "Pausad",
+      "stopped": "Stoppad",
+      "ended": "Uppspelning slutförd",
+      "error": "Uppspelningsfel"
+    },
+    "video": {
+      "idle": "Redo att spela upp",
+      "loading": "Videon laddas…",
+      "playing": "Spelas upp",
+      "paused": "Pausad",
+      "stopped": "Stoppad",
+      "ended": "Uppspelning slutförd",
+      "error": "Uppspelningsfel"
+    },
+    "radio": {
+      "idle": "Redo att strömma",
+      "loading": "Ansluter…",
+      "playing": "Live",
+      "paused": "Pausad",
+      "stopped": "Stoppad",
+      "error": "Strömmen är inte tillgänglig"
+    },
+    "tv": {
+      "idle": "Redo att strömma",
+      "loading": "Ansluter…",
+      "playing": "Livesändning",
+      "paused": "Pausad",
+      "stopped": "Stoppad",
+      "error": "Strömmen är inte tillgänglig"
+    }
+  },
+  "photoViewer": {
+    "close": "Stäng bildvisare",
+    "next": "Visa nästa bild",
+    "previous": "Visa föregående bild",
+    "position": "{{current}} / {{total}}",
+    "dialog": "{{title}}-visare",
+    "enterFullscreen": "Aktivera helskärm",
+    "exitFullscreen": "Avsluta helskärm"
+  },
+  "home": {
+    "heading": "Utforska media",
+    "subtitle": "Påbörja din mediaresa",
+    "categories": {
+      "photos": {
+        "description": "Bläddra bland noggrant kuraterade fotokollektioner"
+      },
+      "audios": {
+        "description": "Utforska artister, album och spår"
+      },
+      "videos": {
+        "description": "Fördjupa dig i filmer och serier på begäran"
+      },
+      "radios": {
+        "description": "Lyssna på direktsända radiostationer"
+      },
+      "tvchannels": {
+        "description": "Titta på direktsända tv-strömmar"
+      },
+      "pages": {
+        "description": "Förhandsgranska UI-mallar och layouter"
+      }
+    }
+  },
+  "photos": {
+    "heading": "Fotokollektioner",
+    "gridSubtitle": "Välj en fotokollektion",
+    "galleryHeading": "Utvalda foton",
+    "descriptions": {
+      "mountains-forests-and-oceans": "Berg, skogar och oceaner",
+      "architectural-highlights-from-major-cities": "Arkitektoniska höjdpunkter från storstäder",
+      "evening-glow-over-a-seaside-town": "Kvällsglöd över en kuststad",
+      "sun-seekers-on-the-waterfront-boulevard": "Solälskare på strandpromenaden"
+    }
+  },
+  "audios": {
+    "heading": "Utforska ljud",
+    "gridSubtitle": "Välj en artist eller ett album",
+    "descriptions": {
+      "alternative-rock-favorites": "Favoriter inom alternativ rock",
+      "icelandic-folk-pop-moods": "Isländska folkpop-stämningar",
+      "electric-jazz-explorations": "Elektriska jazzutforskningar",
+      "bbc-radio-1-session-recording": "BBC Radio 1-sessionsinspelning",
+      "unplugged-reinterpretation": "Avskalad unplugged-tolkning",
+      "warm-acoustic-opener": "Varm akustisk öppning",
+      "gentle-love-song-rendition": "Varsam tolkning av en kärlekssång",
+      "title-track-with-marcus-miller": "Titelspår med Marcus Miller",
+      "atmospheric-album-closer": "Stämningsfullt albumavslut"
+    }
+  },
+  "radios": {
+    "heading": "Livesända radiostationer",
+    "gridSubtitle": "Välj en radiokategori",
+    "descriptions": {
+      "france-inter": "Nyheter, samtal och underhållning",
+      "france-info": "Nyheter och analyser dygnet runt",
+      "fip": "Eklektisk musikmix",
+      "france-culture": "Kultur, filosofi och intervjuer",
+      "france-musique": "Klassisk musik och jazzprogram",
+      "rmc": "Klassisk musik och jazzprogram",
+      "europe1": "Klassisk musik och jazzprogram",
+      "rtl": "Klassisk musik och jazzprogram",
+      "france-bleu-armorique": "Nyheter, samtal och underhållning",
+      "radio-bonheur": "Nyheter, samtal och underhållning"
+    }
+  },
+  "videos": {
+    "heading": "Utvalda videogenrer",
+    "gridSubtitle": "Välj en videokollektion",
+    "descriptions": {
+      "character-driven-storytelling": "Berättelser drivna av karaktärer",
+      "real-world-perspectives": "Perspektiv från verkligheten",
+      "a-family-saga-set-in-icy-frontiers": "En familjesaga vid isiga gränser",
+      "urban-lives-colliding-in-neon-skylines": "Stadsliv som möts under neonsken",
+      "tracking-climate-change-through-the-tides": "Följer klimatförändringar genom tidvattnet",
+      "extended-interviews-with-marine-researchers": "Fördjupade intervjuer med havsforskare"
+    }
+  },
+  "tvchannels": {
+    "heading": "Live-tv-kanaler",
+    "gridSubtitle": "Välj en kanalkategori",
+    "descriptions": {
+      "leading-french-television-network": "Ledande franskt tv-nätverk",
+      "french-public-television-service": "Fransk public service-tv",
+      "french-regional-public-television": "Fransk regional public service-tv",
+      "premium-french-television-channel": "Premium fransk tv-kanal",
+      "french-digital-television-channel": "Fransk digital tv-kanal",
+      "french-public-educational-television": "Fransk offentlig utbildningstv",
+      "french-commercial-television-network": "Franskt kommersiellt tv-nätverk",
+      "arte-television-channel": "Tv-kanalen Arte",
+      "french-children-s-television-channel": "Fransk barn-tv-kanal",
+      "french-news-television-channel": "Fransk nyhetskanal",
+      "french-news-and-talk-television-channel": "Fransk nyhets- och prat-tv-kanal",
+      "french-public-news-television-channel": "Fransk offentlig nyhetskanal",
+      "tv5monde-france-belgique-suisse-monaco-television-channel": "Tv-kanalen TV5Monde France Belgique Suisse Monaco",
+      "french-international-news-television-channel": "Fransk internationell nyhetskanal",
+      "france-24-in-english": "France 24 på engelska",
+      "france-24-in-french": "France 24 på franska",
+      "20-minutes-tv-television-channel": "Tv-kanalen 20 Minutes TV",
+      "french-parliamentary-television-channel": "Fransk parlamentarisk tv-kanal",
+      "le-figaro-idf-television-channel": "Tv-kanalen Le Figaro IDF",
+      "french-television-channel-for-series-and-films": "Fransk tv-kanal för serier och film",
+      "french-general-entertainment-television-channel": "Fransk allmän underhållningskanal",
+      "french-television-channel": "Fransk tv-kanal",
+      "french-sports-television-channel": "Fransk sportkanal",
+      "french-entertainment-television-channel": "Fransk underhållningskanal",
+      "french-documentary-television-channel": "Fransk dokumentärkanal",
+      "french-lifestyle-television-channel": "Fransk livsstilskanal",
+      "french-animation-television-channel": "Fransk animationskanal",
+      "african-news-television-channel": "Afrikansk nyhetskanal",
+      "african-sports-television-channel": "Afrikansk sportkanal",
+      "african-news-in-french": "Afrikanska nyheter på franska",
+      "alpe-d-huez-tv-television-channel": "Tv-kanalen Alpe d’Huez TV",
+      "french-animal-documentary-channel": "Fransk djurdokumentärkanal",
+      "antenne-reunion-television-channel": "Tv-kanalen Antenne Réunion",
+      "french-business-news-channel": "Fransk ekonominyhetskanal",
+      "brionnais-tv-television-channel": "Tv-kanalen Brionnais TV",
+      "canal-32-television-channel": "Tv-kanalen Canal 32",
+      "cannes-lerins-tv-television-channel": "Tv-kanalen Cannes Lérins TV",
+      "dbm-tv-television-channel": "Tv-kanalen DBM TV",
+      "european-news-in-french": "Europeiska nyheter på franska",
+      "fashiontv-paris-l-original-television-channel": "Tv-kanalen FashionTV Paris L'Original",
+      "french-video-game-television-channel": "Fransk tv-kanal för tv-spel",
+      "handicap-tv-france-television-channel": "Tv-kanalen HANDICAP TV France",
+      "iltv-television-channel": "Tv-kanalen ILTV",
+      "french-catholic-television-channel": "Fransk katolsk tv-kanal",
+      "littoral-fm-television-channel": "Tv-kanalen Littoral FM",
+      "mdl-television-channel": "Tv-kanalen MDL",
+      "classical-music-television-channel": "Tv-kanal för klassisk musik",
+      "monte-carlo-digital-television-television-channel": "Tv-kanalen Monte Carlo Digital Television",
+      "music-television-channel": "Musik-tv-kanal",
+      "myzen-tv-television-channel": "Tv-kanalen MyZen TV",
+      "novo19-television-channel": "Tv-kanalen NOVO19",
+      "p2m-tv-television-channel": "Tv-kanalen P2M TV",
+      "entertainment-television-channel": "Underhållningskanal",
+      "puissance-tv-television-channel": "Tv-kanalen Puissance TV",
+      "travel-and-adventure-television-channel": "Tv-kanal för resor och äventyr",
+      "tv7-colmar-television-channel": "Tv-kanalen TV7 Colmar",
+      "viamatele-television-channel": "Tv-kanalen ViàMatélé",
+      "viatelepaese-television-channel": "Tv-kanalen viàTéléPaese"
+    }
+  },
+  "tv": {
+    "liveBadge": "Livesändning",
+    "panelCount": "{{count}} kanal",
+    "panelCountPlural": "{{count}} kanaler"
+  },
+  "radio": {
+    "liveBadge": "Live"
+  }
+}

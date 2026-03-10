@@ -1,0 +1,76 @@
+{
+  "contentTitle": "Live Radio Stations",
+  "contentImage": "/content/images/radios.svg",
+  "mediaItemList": [
+    {
+      "type": "radio",
+      "title": "France Inter",
+      "description": "News, talk, and entertainment",
+      "url": "https://icecast.radiofrance.fr/franceinter-midfi.mp3",
+      "imageUrl": "/content/media/radios/franceinter.png"
+    },
+    {
+      "type": "radio",
+      "title": "France Info",
+      "description": "24/7 news and analysis",
+      "url": "https://icecast.radiofrance.fr/franceinfo-midfi.mp3",
+      "imageUrl": "/content/media/radios/franceinfo.png"
+    },
+    {
+      "type": "radio",
+      "title": "FIP",
+      "description": "Eclectic music blend",
+      "url": "https://icecast.radiofrance.fr/fip-midfi.mp3",
+      "imageUrl": "/content/media/radios/fip.png"
+    },
+    {
+      "type": "radio",
+      "title": "France Culture",
+      "description": "Culture, philosophy, and interviews",
+      "url": "https://icecast.radiofrance.fr/franceculture-midfi.mp3",
+      "imageUrl": "/content/media/radios/fc.png"
+    },
+    {
+      "type": "radio",
+      "title": "France Musique",
+      "description": "Classical and jazz programming",
+      "url": "https://icecast.radiofrance.fr/francemusique-midfi.mp3",
+      "imageUrl": "/content/media/radios/francemusique.png"
+    },
+    {
+      "type": "radio",
+      "title": "RMC",
+      "description": "Classical and jazz programming",
+      "url": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=AudioPlayer_Web_Next",
+      "imageUrl": "/content/media/radios/rmc.png"
+    },    
+    {
+      "type": "radio",
+      "title": "EUROPE1",
+      "description": "Classical and jazz programming",
+      "url": "http://europe1.lmn.fm/europe1.mp3",
+      "imageUrl": "/content/media/radios/europe1.png"
+    },
+    {
+      "type": "radio",
+      "title": "RTL",
+      "description": "Classical and jazz programming",
+      "url": "https://streaming.radio.rtl.fr/rtl-1-44-128?listen=webCwsBCggNCQgLDQUGBAcGBg",
+      "imageUrl": "/content/media/radios/rtl.png"
+    },    
+    {
+      "type": "radio",
+      "title": "France Bleu Armorique",
+      "description": "News, talk, and entertainment",
+      "url": "https://icecast.radiofrance.fr/fbarmorique-midfi.mp3",
+      "imageUrl": "/content/media/radios/armorique.png"
+    },    
+    {
+      "type": "radio",
+      "title": "Radio Bonheur",
+      "description": "News, talk, and entertainment",
+      "url": "https://radiobonheur.ice.infomaniak.ch/radiobonheur-128-1.mp3",
+      "imageUrl": "/content/media/radios/radiobonheur.png"
+    }
+  ]
+}

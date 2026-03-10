@@ -1,0 +1,13 @@
+{
+  "contentTitle": "Miles Davis Discography",
+  "contentImage": "/content/images/audios.svg",
+  "mediaItemList": [
+    {
+      "type": "folder",
+      "title": "Tutu",
+      "description": "1986 fusion classic",
+      "url": "/content/audios/miles-davis/tutu/content.json",
+      "imageUrl": "/content/images/audios.svg"
+    }
+  ]
+}

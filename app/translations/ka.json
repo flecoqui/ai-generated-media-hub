@@ -1,0 +1,259 @@
+{
+  "app": {
+    "brand": "MediaHub",
+    "footer": "© {{year}} MediaHub. ყველა უფლება დაცულია."
+  },
+  "navigation": {
+    "open": "ნავიგაციის გახსნა",
+    "close": "ნავიგაციის დახურვა",
+    "explore": "აღმოჩენა",
+    "settings": "პარამეტრები"
+  },
+  "settings": {
+    "title": "გაამართეთ თქვენი გამოცდილება",
+    "themeLabel": "თემა",
+    "themeDescription": "აირჩიეთ ფერის აქცენტი ღილაკებისა და გამოკვეთილი ელემენტებისთვის.",
+    "languageLabel": "ენა",
+    "languageDescription": "აირჩიეთ ინტერფეისის ენა.",
+    "themes": {
+      "blue": "ლურჯი",
+      "green": "მწვანე",
+      "grey": "ნაცრისფერი",
+      "orange": "ნარინჯისფერი",
+      "purple": "იისფერი"
+    }
+  },
+  "categories": {
+    "photos": "ფოტოები",
+    "audios": "აუდიო",
+    "videos": "ვიდეო",
+    "radios": "რადიო",
+    "tvchannels": "ტელეარხები",
+    "pages": "გვერდები"
+  },
+  "media": {
+    "gridAria": "მედიის ბადე {{heading}}-ისთვის"
+  },
+  "languages": {
+    "en": "ინგლისური",
+    "fr": "ფრანგული",
+    "de": "გერმანული",
+    "it": "იტალიური",
+    "es": "ესპანური",
+    "pt": "პორტუგალიური",
+    "nl": "ჰოლანდიური",
+    "zh-Hant": "ტრადიციული ჩინური",
+    "ja": "იაპონური",
+    "ko": "კორეული",
+    "ta": "ტამილური",
+    "sv": "შვედური",
+    "ka": "ქართული"
+  },
+  "buttons": {
+    "open": "გახსენი {{title}}",
+    "play": "დაიწყე",
+    "pause": "პაუზა",
+    "stop": "გაჩერება",
+    "download": "ჩამოტვირთვა",
+    "fullscreenEnter": "სრულ ეკრანზე გადასვლა",
+    "fullscreenExit": "სრულ ეკრანიდან გამოსვლა",
+    "next": "შემდეგი",
+    "previous": "წინა",
+    "close": "დახურვა"
+  },
+  "status": {
+    "audio": {
+      "idle": "მზა დასაკრავად",
+      "loading": "აუდიო იტვირთება…",
+      "playing": "დაკვრა მიმდინარეობს",
+      "paused": "პაუზაზეა",
+      "stopped": "გაჩერებულია",
+      "ended": "დაკვრა დასრულდა",
+      "error": "დაკვრის შეცდომა"
+    },
+    "video": {
+      "idle": "მზა დასაკრავად",
+      "loading": "ვიდეო იტვირთება…",
+      "playing": "დაკვრა მიმდინარეობს",
+      "paused": "პაუზაზეა",
+      "stopped": "გაჩერებულია",
+      "ended": "დაკვრა დასრულდა",
+      "error": "დაკვრის შეცდომა"
+    },
+    "radio": {
+      "idle": "მზა სტრიმისთვის",
+      "loading": "დაკავშირება…",
+      "playing": "ცოცხალი",
+      "paused": "პაუზაზეა",
+      "stopped": "გაჩერებულია",
+      "error": "სტრიმი მიუწვდომელია"
+    },
+    "tv": {
+      "idle": "მზა სტრიმისთვის",
+      "loading": "დაკავშირება…",
+      "playing": "ცოცხალი",
+      "paused": "პაუზაზეა",
+      "stopped": "გაჩერებულია",
+      "error": "სტრიმი მიუწვდომელია"
+    }
+  },
+  "photoViewer": {
+    "close": "ფოტო დათვალიერების დახურვა",
+    "next": "შემდეგი ფოტოს ნახვა",
+    "previous": "წინა ფოტოს ნახვა",
+    "position": "{{current}} / {{total}}",
+    "dialog": "{{title}} დათვალიერება",
+    "enterFullscreen": "სრულ ეკრანზე გადასვლა",
+    "exitFullscreen": "სრულ ეკრანიდან გამოსვლა"
+  },
+  "home": {
+    "heading": "გამოიკვლიეთ მედია",
+    "subtitle": "დაიიწყეთ თქვენი მედიაგზა",
+    "categories": {
+      "photos": {
+        "description": "დაათვალიერეთ შერჩეული ფოტოკოლექციები"
+      },
+      "audios": {
+        "description": "აღმოაჩინეთ არტისტები, ალბომები და ტრეკები"
+      },
+      "videos": {
+        "description": "ჩაიძირეთ მოთხოვნად ფილმებსა და შოუებში"
+      },
+      "radios": {
+        "description": "მოუსმინეთ ცოცხალ რადიოსადგურებს"
+      },
+      "tvchannels": {
+        "description": "უყურეთ ცოცხალ ტელეარხებს"
+      },
+      "pages": {
+        "description": "წინასწარ დაათვალიერეთ UI მაკეტები და განლაგებები"
+      }
+    }
+  },
+  "photos": {
+    "heading": "ფოტოკოლექციები",
+    "gridSubtitle": "აირჩიეთ ფოტოკოლექცია",
+    "galleryHeading": "რჩეული ფოტოები",
+    "descriptions": {
+      "mountains-forests-and-oceans": "მთები, ტყეები და ოკეანეები",
+      "architectural-highlights-from-major-cities": "ძირითად ქალაქებში არქიტექტურული მარგალიტები",
+      "evening-glow-over-a-seaside-town": "საღამოს ნათება სანაპირო ქალაქზე",
+      "sun-seekers-on-the-waterfront-boulevard": "მზის მონატრები სანაპიროს ბულვარზე"
+    }
+  },
+  "audios": {
+    "heading": "აუდიოს აღმოჩენა",
+    "gridSubtitle": "აირჩიეთ არტისტი ან ალბომი",
+    "descriptions": {
+      "alternative-rock-favorites": "ალტერნატიული როკის ფავორიტები",
+      "icelandic-folk-pop-moods": "ისლანდიური ფოლკ-პოპის განწყობები",
+      "electric-jazz-explorations": "ელექტრონული ჯაზის კვლევები",
+      "bbc-radio-1-session-recording": "BBC Radio 1-ის სესიის ჩანაწერი",
+      "unplugged-reinterpretation": "Unplugged ახლებური ვერსია",
+      "warm-acoustic-opener": "თბილი აკუსტიკური ინტრო",
+      "gentle-love-song-rendition": "ნაზი სასიყვარულო სიმღერის შესრულება",
+      "title-track-with-marcus-miller": "სათაური ტრეკი მარკუს მილერთან",
+      "atmospheric-album-closer": "ალბომის ატმოსფერული ფინალი"
+    }
+  },
+  "radios": {
+    "heading": "ცოცხალი რადიოსადგურები",
+    "gridSubtitle": "აირჩიეთ რადიოს კატეგორია",
+    "descriptions": {
+      "france-inter": "სიახლეები, საუბრები და გართობა",
+      "france-info": "24/7 სიახლეები და ანალიზი",
+      "fip": "ეკლექტიკური მუსიკის მიქსი",
+      "france-culture": "კულტურა, ფილოსოფია და ინტერვიუები",
+      "france-musique": "კლასიკური და ჯაზის პროგრამები",
+      "rmc": "კლასიკური და ჯაზის პროგრამები",
+      "europe1": "კლასიკური და ჯაზის პროგრამები",
+      "rtl": "კლასიკური და ჯაზის პროგრამები",
+      "france-bleu-armorique": "სიახლეები, საუბრები და გართობა",
+      "radio-bonheur": "სიახლეები, საუბრები და გართობა"
+    }
+  },
+  "videos": {
+    "heading": "რჩეული ვიდეო ჟანრები",
+    "gridSubtitle": "აირჩიეთ ვიდეო კოლექცია",
+    "descriptions": {
+      "character-driven-storytelling": "პერსონაჟებზე ორიენტირებული თხრობა",
+      "real-world-perspectives": "რეალური სამყაროს ხედვები",
+      "a-family-saga-set-in-icy-frontiers": "ოჯახური საგა ყინულოვან საზღვრებზე",
+      "urban-lives-colliding-in-neon-skylines": "ურბანული ცხოვრებები ნეონის ცაზე",
+      "tracking-climate-change-through-the-tides": "კლიმატის ცვლილების გაზომვა მოქცევებით",
+      "extended-interviews-with-marine-researchers": "გაფართოებული ინტერვიუები ზღვის მკვლევრებთან"
+    }
+  },
+  "tvchannels": {
+    "heading": "ცოცხალი ტელეარხები",
+    "gridSubtitle": "აირჩიეთ არხის კატეგორია",
+    "descriptions": {
+      "leading-french-television-network": "საფრანგეთის წამყვანი ტელევიზიური ქსელი",
+      "french-public-television-service": "საფრანგეთის საზოგადოებრივი ტელესერვისი",
+      "french-regional-public-television": "საფრანგეთის რეგიონული საზოგადოებრივი ტელევიზია",
+      "premium-french-television-channel": "პრემიუმ კლასის ფრანგული ტელეარხი",
+      "french-digital-television-channel": "ფრანგული ციფრული ტელეარხი",
+      "french-public-educational-television": "საფრანგეთის საზოგადოებრივი საგანმანათლებლო ტელევიზია",
+      "french-commercial-television-network": "ფრანგული კომერციული ტელევიზიური ქსელი",
+      "arte-television-channel": "ტელეარხი Arte",
+      "french-children-s-television-channel": "ფრანგული საბავშვო ტელეარხი",
+      "french-news-television-channel": "ფრანგული საინფორმაციო ტელეარხი",
+      "french-news-and-talk-television-channel": "ფრანგული საინფორმაციო და თოქ-საათი არხი",
+      "french-public-news-television-channel": "ფრანგული საზოგადოებრივი საინფორმაციო არხი",
+      "tv5monde-france-belgique-suisse-monaco-television-channel": "ტელეარხი TV5Monde France Belgique Suisse Monaco",
+      "french-international-news-television-channel": "ფრანგული საერთაშორისო საინფორმაციო არხი",
+      "france-24-in-english": "France 24 ინგლისურად",
+      "france-24-in-french": "France 24 ფრანგულად",
+      "20-minutes-tv-television-channel": "ტელეარხი 20 Minutes TV",
+      "french-parliamentary-television-channel": "ფრანგული საპარლამენტო ტელეარხი",
+      "le-figaro-idf-television-channel": "ტელეარხი Le Figaro IDF",
+      "french-television-channel-for-series-and-films": "ფრანგული სერიალებისა და ფილმების არხი",
+      "french-general-entertainment-television-channel": "ფრანგული ზოგადი გასართობი არხი",
+      "french-television-channel": "ფრანგული ტელეარხი",
+      "french-sports-television-channel": "ფრანგული სპორტული ტელეარხი",
+      "french-entertainment-television-channel": "ფრანგული გასართობი ტელეარხი",
+      "french-documentary-television-channel": "ფრანგული დოკუმენტური ტელეარხი",
+      "french-lifestyle-television-channel": "ფრანგული ცხოვრების სტილის ტელეარხი",
+      "french-animation-television-channel": "ფრანგული ანიმაციის ტელეარხი",
+      "african-news-television-channel": "აფრიკული საინფორმაციო ტელეარხი",
+      "african-sports-television-channel": "აფრიკული სპორტული ტელეარხი",
+      "african-news-in-french": "აფრიკული სიახლეები ფრანგულად",
+      "alpe-d-huez-tv-television-channel": "ტელეარხი Alpe d’Huez TV",
+      "french-animal-documentary-channel": "ფრანგული ცხოველთა დოკუმენტალური არხი",
+      "antenne-reunion-television-channel": "ტელეარხი Antenne Réunion",
+      "french-business-news-channel": "ფრანგული ბიზნეს-ინფორმაციის არხი",
+      "brionnais-tv-television-channel": "ტელეარხი Brionnais TV",
+      "canal-32-television-channel": "ტელეარხი Canal 32",
+      "cannes-lerins-tv-television-channel": "ტელეარხი Cannes Lérins TV",
+      "dbm-tv-television-channel": "ტელეარხი DBM TV",
+      "european-news-in-french": "ევროპული სიახლეები ფრანგულად",
+      "fashiontv-paris-l-original-television-channel": "ტელეარხი FashionTV Paris L'Original",
+      "french-video-game-television-channel": "ფრანგული ვიდეოთამაშების ტელეარხი",
+      "handicap-tv-france-television-channel": "ტელეარხი HANDICAP TV France",
+      "iltv-television-channel": "ტელეარხი ILTV",
+      "french-catholic-television-channel": "ფრანგული კათოლიკური ტელეარხი",
+      "littoral-fm-television-channel": "ტელეარხი Littoral FM",
+      "mdl-television-channel": "ტელეარხი MDL",
+      "classical-music-television-channel": "კლასიკური მუსიკის ტელეარხი",
+      "monte-carlo-digital-television-television-channel": "ტელეარხი Monte Carlo Digital Television",
+  "music-television-channel": "მუსიკალური ტელეარხი",
+      "myzen-tv-television-channel": "ტელეარხი MyZen TV",
+      "novo19-television-channel": "ტელეარხი NOVO19",
+      "p2m-tv-television-channel": "ტელეარხი P2M TV",
+      "entertainment-television-channel": "გასართობი ტელეარხი",
+      "puissance-tv-television-channel": "ტელეარხი Puissance TV",
+      "travel-and-adventure-television-channel": "მოგზაურობის და თავგადასავლების ტელეარხი",
+      "tv7-colmar-television-channel": "ტელეარხი TV7 Colmar",
+      "viamatele-television-channel": "ტელეარხი ViàMatélé",
+      "viatelepaese-television-channel": "ტელეარხი viàTéléPaese"
+    }
+  },
+  "tv": {
+    "liveBadge": "ცოცხალი ტრანსლიაცია",
+    "panelCount": "{{count}} არხი",
+    "panelCountPlural": "{{count}} არხი"
+  },
+  "radio": {
+    "liveBadge": "ცოცხალი"
+  }
+}

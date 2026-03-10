@@ -1,0 +1,22 @@
+{
+  "contentTitle": "Documentary Spotlights",
+  "contentImage": "/content/images/videos.svg",
+  "mediaItemList": [
+    {
+      "type": "video",
+      "title": "Oceans in Motion",
+      "description": "Tracking climate change through the tides",
+      "duration": "00:52:00",
+      "url": "/content/media/videos/movie3.mp4",
+      "imageUrl": "/content/media/videos/movie3.jpg"
+    },
+    {
+      "type": "video",
+      "title": "Oceans in Motion (Director's Cut)",
+      "description": "Extended interviews with marine researchers",
+      "duration": "01:05:00",
+      "url": "/content/media/videos/movie3.mp4",
+      "imageUrl": "/content/media/videos/movie3.jpg"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "app": {
+    "brand": "MediaHub",
+    "footer": "© {{year}} MediaHub. Todos os direitos reservados."
+  },
+  "navigation": {
+    "open": "Abrir navegação",
+    "close": "Fechar navegação",
+    "explore": "Explorar",
+    "settings": "Configurações"
+  },
+  "settings": {
+    "title": "Personalize a experiência",
+    "themeLabel": "Tema",
+    "themeDescription": "Escolha a cor de destaque usada em botões e destaques.",
+    "languageLabel": "Idioma",
+    "languageDescription": "Selecione o idioma da interface.",
+    "themes": {
+      "blue": "Azul",
+      "green": "Verde",
+      "grey": "Cinza",
+      "orange": "Laranja",
+      "purple": "Roxo"
+    }
+  },
+  "categories": {
+    "photos": "Fotos",
+    "audios": "Áudio",
+    "videos": "Vídeo",
+    "radios": "Rádio",
+    "tvchannels": "Canais de TV",
+    "pages": "Páginas"
+  },
+  "media": {
+    "gridAria": "Grade de mídia para {{heading}}"
+  },
+  "languages": {
+    "en": "Inglês",
+    "fr": "Francês",
+    "de": "Alemão",
+    "it": "Italiano",
+    "es": "Espanhol",
+    "pt": "Português",
+    "nl": "Holandês",
+    "zh-Hant": "Chinês tradicional",
+    "ja": "Japonês",
+    "ko": "Coreano",
+    "ta": "Tâmil",
+    "sv": "Sueco",
+    "ka": "Georgiano"
+  },
+  "buttons": {
+    "open": "Abrir {{title}}",
+    "play": "Reproduzir",
+    "pause": "Pausar",
+    "stop": "Parar",
+    "download": "Baixar",
+    "fullscreenEnter": "Entrar em tela cheia",
+    "fullscreenExit": "Sair da tela cheia",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "close": "Fechar"
+  },
+  "status": {
+    "audio": {
+      "idle": "Pronto para reproduzir",
+      "loading": "Carregando áudio…",
+      "playing": "Reproduzindo",
+      "paused": "Pausado",
+      "stopped": "Parado",
+      "ended": "Reprodução concluída",
+      "error": "Erro de reprodução"
+    },
+    "video": {
+      "idle": "Pronto para reproduzir",
+      "loading": "Carregando vídeo…",
+      "playing": "Reproduzindo",
+      "paused": "Pausado",
+      "stopped": "Parado",
+      "ended": "Reprodução concluída",
+      "error": "Erro de reprodução"
+    },
+    "radio": {
+      "idle": "Pronto para transmitir",
+      "loading": "Conectando…",
+      "playing": "Ao vivo",
+      "paused": "Pausado",
+      "stopped": "Parado",
+      "error": "Transmissão indisponível"
+    },
+    "tv": {
+      "idle": "Pronto para transmitir",
+      "loading": "Conectando…",
+      "playing": "Ao vivo",
+      "paused": "Pausado",
+      "stopped": "Parado",
+      "error": "Transmissão indisponível"
+    }
+  },
+  "photoViewer": {
+    "close": "Fechar visualizador de fotos",
+    "next": "Ver próxima foto",
+    "previous": "Ver foto anterior",
+    "position": "{{current}} / {{total}}",
+    "dialog": "Visualizador {{title}}",
+    "enterFullscreen": "Ativar tela cheia",
+    "exitFullscreen": "Sair da tela cheia"
+  },
+  "home": {
+    "heading": "Explore mídias",
+    "subtitle": "Comece sua jornada de mídia",
+    "categories": {
+      "photos": {
+        "description": "Navegue por coleções de fotos curadas"
+      },
+      "audios": {
+        "description": "Explore artistas, álbuns e faixas"
+      },
+      "videos": {
+        "description": "Mergulhe em filmes e séries sob demanda"
+      },
+      "radios": {
+        "description": "Ouça estações de rádio ao vivo"
+      },
+      "tvchannels": {
+        "description": "Assista a canais de TV ao vivo"
+      },
+      "pages": {
+        "description": "Visualize mockups e layouts da interface"
+      }
+    }
+  },
+  "photos": {
+    "heading": "Coleções de fotos",
+    "gridSubtitle": "Escolha uma coleção de fotos",
+    "galleryHeading": "Fotos em destaque",
+    "descriptions": {
+      "mountains-forests-and-oceans": "Montanhas, florestas e oceanos",
+      "architectural-highlights-from-major-cities": "Destaques arquitetônicos das grandes cidades",
+      "evening-glow-over-a-seaside-town": "Brilho do entardecer sobre uma cidade litorânea",
+      "sun-seekers-on-the-waterfront-boulevard": "Banho de sol no calçadão à beira-mar"
+    }
+  },
+  "audios": {
+    "heading": "Explorar áudio",
+    "gridSubtitle": "Escolha um artista ou álbum",
+    "descriptions": {
+      "alternative-rock-favorites": "Favoritos do rock alternativo",
+      "icelandic-folk-pop-moods": "Climas folk-pop islandeses",
+      "electric-jazz-explorations": "Explorações de jazz elétrico",
+      "bbc-radio-1-session-recording": "Gravação da sessão da BBC Radio 1",
+      "unplugged-reinterpretation": "Releitura unplugged",
+      "warm-acoustic-opener": "Abertura acústica calorosa",
+      "gentle-love-song-rendition": "Interpretação suave de uma canção de amor",
+      "title-track-with-marcus-miller": "Faixa-título com Marcus Miller",
+      "atmospheric-album-closer": "Encerramento atmosférico do álbum"
+    }
+  },
+  "radios": {
+    "heading": "Estações de rádio ao vivo",
+    "gridSubtitle": "Escolha uma categoria de rádio",
+    "descriptions": {
+      "france-inter": "Notícias, talk shows e entretenimento",
+      "france-info": "Notícias e análise 24 horas por dia",
+      "fip": "Mistura musical eclética",
+      "france-culture": "Cultura, filosofia e entrevistas",
+      "france-musique": "Programação de música clássica e jazz",
+      "rmc": "Programação de música clássica e jazz",
+      "europe1": "Programação de música clássica e jazz",
+      "rtl": "Programação de música clássica e jazz",
+      "france-bleu-armorique": "Notícias, talk shows e entretenimento",
+      "radio-bonheur": "Notícias, talk shows e entretenimento"
+    }
+  },
+  "videos": {
+    "heading": "Gêneros de vídeo em destaque",
+    "gridSubtitle": "Escolha uma coleção de vídeos",
+    "descriptions": {
+      "character-driven-storytelling": "Narrativas guiadas pelos personagens",
+      "real-world-perspectives": "Perspectivas do mundo real",
+      "a-family-saga-set-in-icy-frontiers": "Saga familiar ambientada em fronteiras geladas",
+      "urban-lives-colliding-in-neon-skylines": "Vidas urbanas que se cruzam sob luzes de néon",
+      "tracking-climate-change-through-the-tides": "Acompanhe as mudanças climáticas pelas marés",
+      "extended-interviews-with-marine-researchers": "Entrevistas estendidas com pesquisadores marinhos"
+    }
+  },
+  "tvchannels": {
+    "heading": "Canais de TV ao vivo",
+    "gridSubtitle": "Escolha uma categoria de canais",
+    "descriptions": {
+      "leading-french-television-network": "Principal emissora de televisão francesa",
+      "french-public-television-service": "Serviço público de televisão francês",
+      "french-regional-public-television": "Televisão pública regional francesa",
+      "premium-french-television-channel": "Canal de televisão francês premium",
+      "french-digital-television-channel": "Canal de televisão digital francês",
+      "french-public-educational-television": "Televisão educativa pública francesa",
+      "french-commercial-television-network": "Rede de televisão comercial francesa",
+      "arte-television-channel": "Canal de televisão Arte",
+      "french-children-s-television-channel": "Canal de televisão infantil francês",
+      "french-news-television-channel": "Canal de notícias francês",
+      "french-news-and-talk-television-channel": "Canal francês de notícias e debates",
+      "french-public-news-television-channel": "Canal público de notícias francês",
+      "tv5monde-france-belgique-suisse-monaco-television-channel": "Canal de televisão TV5Monde France Belgique Suisse Monaco",
+      "french-international-news-television-channel": "Canal internacional de notícias francês",
+      "france-24-in-english": "France 24 em inglês",
+      "france-24-in-french": "France 24 em francês",
+      "20-minutes-tv-television-channel": "Canal de televisão 20 Minutes TV",
+      "french-parliamentary-television-channel": "Canal parlamentar francês",
+      "le-figaro-idf-television-channel": "Canal de televisão Le Figaro IDF",
+      "french-television-channel-for-series-and-films": "Canal francês para séries e filmes",
+      "french-general-entertainment-television-channel": "Canal francês de entretenimento geral",
+      "french-television-channel": "Canal de televisão francês",
+      "french-sports-television-channel": "Canal esportivo francês",
+      "french-entertainment-television-channel": "Canal de entretenimento francês",
+      "french-documentary-television-channel": "Canal de documentários francês",
+      "french-lifestyle-television-channel": "Canal francês de estilo de vida",
+      "french-animation-television-channel": "Canal francês de animação",
+      "african-news-television-channel": "Canal de notícias africano",
+      "african-sports-television-channel": "Canal esportivo africano",
+      "african-news-in-french": "Notícias africanas em francês",
+      "alpe-d-huez-tv-television-channel": "Canal de televisão Alpe d’Huez TV",
+      "french-animal-documentary-channel": "Canal francês de documentários sobre animais",
+      "antenne-reunion-television-channel": "Canal de televisão Antenne Réunion",
+      "french-business-news-channel": "Canal francês de notícias de negócios",
+      "brionnais-tv-television-channel": "Canal de televisão Brionnais TV",
+      "canal-32-television-channel": "Canal de televisão Canal 32",
+      "cannes-lerins-tv-television-channel": "Canal de televisão Cannes Lérins TV",
+      "dbm-tv-television-channel": "Canal de televisão DBM TV",
+      "european-news-in-french": "Notícias europeias em francês",
+      "fashiontv-paris-l-original-television-channel": "Canal de televisão FashionTV Paris L'Original",
+      "french-video-game-television-channel": "Canal francês de videogames",
+      "handicap-tv-france-television-channel": "Canal de televisão HANDICAP TV France",
+      "iltv-television-channel": "Canal de televisão ILTV",
+      "french-catholic-television-channel": "Canal de televisão católico francês",
+      "littoral-fm-television-channel": "Canal de televisão Littoral FM",
+      "mdl-television-channel": "Canal de televisão MDL",
+      "classical-music-television-channel": "Canal de televisão de música clássica",
+      "monte-carlo-digital-television-television-channel": "Canal de televisão Monte Carlo Digital Television",
+      "music-television-channel": "Canal de televisão musical",
+      "myzen-tv-television-channel": "Canal de televisão MyZen TV",
+      "novo19-television-channel": "Canal de televisão NOVO19",
+      "p2m-tv-television-channel": "Canal de televisão P2M TV",
+      "entertainment-television-channel": "Canal de televisão de entretenimento",
+      "puissance-tv-television-channel": "Canal de televisão Puissance TV",
+      "travel-and-adventure-television-channel": "Canal de viagens e aventura",
+      "tv7-colmar-television-channel": "Canal de televisão TV7 Colmar",
+      "viamatele-television-channel": "Canal de televisão ViàMatélé",
+      "viatelepaese-television-channel": "Canal de televisão viàTéléPaese"
+    }
+  },
+  "tv": {
+    "liveBadge": "Transmissão ao vivo",
+    "panelCount": "{{count}} canal",
+    "panelCountPlural": "{{count}} canais"
+  },
+  "radio": {
+    "liveBadge": "Ao vivo"
+  }
+}

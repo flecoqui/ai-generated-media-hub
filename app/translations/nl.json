@@ -1,0 +1,259 @@
+{
+  "app": {
+    "brand": "MediaHub",
+    "footer": "© {{year}} MediaHub. Alle rechten voorbehouden."
+  },
+  "navigation": {
+    "open": "Navigatie openen",
+    "close": "Navigatie sluiten",
+    "explore": "Verkennen",
+    "settings": "Instellingen"
+  },
+  "settings": {
+    "title": "Pas je ervaring aan",
+    "themeLabel": "Thema",
+    "themeDescription": "Kies de accentkleur voor knoppen en hoogtepunten.",
+    "languageLabel": "Taal",
+    "languageDescription": "Selecteer de interfacetaal.",
+    "themes": {
+      "blue": "Blauw",
+      "green": "Groen",
+      "grey": "Grijs",
+      "orange": "Oranje",
+      "purple": "Paars"
+    }
+  },
+  "categories": {
+    "photos": "Foto's",
+    "audios": "Audio",
+    "videos": "Video",
+    "radios": "Radio",
+    "tvchannels": "Tv-zenders",
+    "pages": "Pagina's"
+  },
+  "media": {
+    "gridAria": "Mediaraster voor {{heading}}"
+  },
+  "languages": {
+    "en": "Engels",
+    "fr": "Frans",
+    "de": "Duits",
+    "it": "Italiaans",
+    "es": "Spaans",
+    "pt": "Portugees",
+    "nl": "Nederlands",
+    "zh-Hant": "Traditioneel Chinees",
+    "ja": "Japans",
+    "ko": "Koreaans",
+    "ta": "Tamil",
+    "sv": "Zweeds",
+    "ka": "Georgisch"
+  },
+  "buttons": {
+    "open": "{{title}} openen",
+    "play": "Afspelen",
+    "pause": "Pauzeren",
+    "stop": "Stoppen",
+    "download": "Downloaden",
+    "fullscreenEnter": "Volledig scherm openen",
+    "fullscreenExit": "Volledig scherm verlaten",
+    "next": "Volgende",
+    "previous": "Vorige",
+    "close": "Sluiten"
+  },
+  "status": {
+    "audio": {
+      "idle": "Klaar om af te spelen",
+      "loading": "Audio wordt geladen…",
+      "playing": "Bezig met afspelen",
+      "paused": "Gepauzeerd",
+      "stopped": "Gestopt",
+      "ended": "Afspelen voltooid",
+      "error": "Afspeelfout"
+    },
+    "video": {
+      "idle": "Klaar om af te spelen",
+      "loading": "Video wordt geladen…",
+      "playing": "Bezig met afspelen",
+      "paused": "Gepauzeerd",
+      "stopped": "Gestopt",
+      "ended": "Afspelen voltooid",
+      "error": "Afspeelfout"
+    },
+    "radio": {
+      "idle": "Klaar om te streamen",
+      "loading": "Verbinden…",
+      "playing": "Live",
+      "paused": "Gepauzeerd",
+      "stopped": "Gestopt",
+      "error": "Stream niet beschikbaar"
+    },
+    "tv": {
+      "idle": "Klaar om te streamen",
+      "loading": "Verbinden…",
+      "playing": "Nu live",
+      "paused": "Gepauzeerd",
+      "stopped": "Gestopt",
+      "error": "Stream niet beschikbaar"
+    }
+  },
+  "photoViewer": {
+    "close": "Fotoviewer sluiten",
+    "next": "Volgende foto bekijken",
+    "previous": "Vorige foto bekijken",
+    "position": "{{current}} / {{total}}",
+    "dialog": "{{title}}-viewer",
+    "enterFullscreen": "Volledig scherm openen",
+    "exitFullscreen": "Volledig scherm verlaten"
+  },
+  "home": {
+    "heading": "Ontdek media",
+    "subtitle": "Begin je mediareis",
+    "categories": {
+      "photos": {
+        "description": "Blader door zorgvuldig samengestelde fotocollecties"
+      },
+      "audios": {
+        "description": "Ontdek artiesten, albums en nummers"
+      },
+      "videos": {
+        "description": "Duik in films en series op aanvraag"
+      },
+      "radios": {
+        "description": "Luister naar live-radiostations"
+      },
+      "tvchannels": {
+        "description": "Bekijk live tv-streams"
+      },
+      "pages": {
+        "description": "Bekijk UI-mock-ups en lay-outs"
+      }
+    }
+  },
+  "photos": {
+    "heading": "Fotocollecties",
+    "gridSubtitle": "Kies een fotocollectie",
+    "galleryHeading": "Uitgelichte foto's",
+    "descriptions": {
+      "mountains-forests-and-oceans": "Bergen, bossen en oceanen",
+      "architectural-highlights-from-major-cities": "Architectonische hoogtepunten van grote steden",
+      "evening-glow-over-a-seaside-town": "Avondgloed over een kustplaats",
+      "sun-seekers-on-the-waterfront-boulevard": "Zonaanbidders op de boulevard aan het water"
+    }
+  },
+  "audios": {
+    "heading": "Audio verkennen",
+    "gridSubtitle": "Kies een artiest of album",
+    "descriptions": {
+      "alternative-rock-favorites": "Favorieten uit de alternatieve rock",
+      "icelandic-folk-pop-moods": "IJslandse folkpop-sferen",
+      "electric-jazz-explorations": "Elektrische jazzverkenningen",
+      "bbc-radio-1-session-recording": "BBC Radio 1-sessieopname",
+      "unplugged-reinterpretation": "Unplugged-herinterpretatie",
+      "warm-acoustic-opener": "Warme akoestische opener",
+      "gentle-love-song-rendition": "Zachte uitvoering van een liefdeslied",
+      "title-track-with-marcus-miller": "Titelnummer met Marcus Miller",
+      "atmospheric-album-closer": "Sfeervolle albumafsluiter"
+    }
+  },
+  "radios": {
+    "heading": "Live-radiostations",
+    "gridSubtitle": "Kies een radiocategorie",
+    "descriptions": {
+      "france-inter": "Nieuws, talkshows en entertainment",
+      "france-info": "24/7 nieuws en analyse",
+      "fip": "Eclectische muziekmix",
+      "france-culture": "Cultuur, filosofie en interviews",
+      "france-musique": "Programmering met klassieke muziek en jazz",
+      "rmc": "Programmering met klassieke muziek en jazz",
+      "europe1": "Programmering met klassieke muziek en jazz",
+      "rtl": "Programmering met klassieke muziek en jazz",
+      "france-bleu-armorique": "Nieuws, talkshows en entertainment",
+      "radio-bonheur": "Nieuws, talkshows en entertainment"
+    }
+  },
+  "videos": {
+    "heading": "Uitgelichte videogenres",
+    "gridSubtitle": "Kies een videocollectie",
+    "descriptions": {
+      "character-driven-storytelling": "Personagegedreven verhalen",
+      "real-world-perspectives": "Perspectieven uit de echte wereld",
+      "a-family-saga-set-in-icy-frontiers": "Een familiesaga aan ijzige grenzen",
+      "urban-lives-colliding-in-neon-skylines": "Stedelijke levens die botsen onder neonlichten",
+      "tracking-climate-change-through-the-tides": "Klimaatverandering volgen via de getijden",
+      "extended-interviews-with-marine-researchers": "Uitgebreide interviews met mariene onderzoekers"
+    }
+  },
+  "tvchannels": {
+    "heading": "Live-tv-zenders",
+    "gridSubtitle": "Kies een zendercategorie",
+    "descriptions": {
+      "leading-french-television-network": "Leidende Franse televisienetwerk",
+      "french-public-television-service": "Franse publieke televisiedienst",
+      "french-regional-public-television": "Franse regionale publieke televisie",
+      "premium-french-television-channel": "Premium Franse televisiezender",
+      "french-digital-television-channel": "Franse digitale televisiezender",
+      "french-public-educational-television": "Franse publieke educatieve televisie",
+      "french-commercial-television-network": "Frans commercieel televisienetwerk",
+      "arte-television-channel": "Televisiezender Arte",
+      "french-children-s-television-channel": "Franse kindertelevisiezender",
+      "french-news-television-channel": "Franse nieuwszender",
+      "french-news-and-talk-television-channel": "Franse nieuws- en praatzender",
+      "french-public-news-television-channel": "Franse publieke nieuwszender",
+      "tv5monde-france-belgique-suisse-monaco-television-channel": "Televisiezender TV5Monde France Belgique Suisse Monaco",
+      "french-international-news-television-channel": "Franse internationale nieuwszender",
+      "france-24-in-english": "France 24 in het Engels",
+      "france-24-in-french": "France 24 in het Frans",
+      "20-minutes-tv-television-channel": "Televisiezender 20 Minutes TV",
+      "french-parliamentary-television-channel": "Franse parlementaire televisiezender",
+      "le-figaro-idf-television-channel": "Televisiezender Le Figaro IDF",
+      "french-television-channel-for-series-and-films": "Franse zender voor series en films",
+      "french-general-entertainment-television-channel": "Franse algemene entertainmentzender",
+      "french-television-channel": "Franse televisiezender",
+      "french-sports-television-channel": "Franse sportzender",
+      "french-entertainment-television-channel": "Franse entertainmentzender",
+      "french-documentary-television-channel": "Franse documentairezender",
+      "french-lifestyle-television-channel": "Franse lifestylezender",
+      "french-animation-television-channel": "Franse animatiezender",
+      "african-news-television-channel": "Afrikaanse nieuwszender",
+      "african-sports-television-channel": "Afrikaanse sportzender",
+      "african-news-in-french": "Afrikaanse nieuws in het Frans",
+      "alpe-d-huez-tv-television-channel": "Televisiezender Alpe d’Huez TV",
+      "french-animal-documentary-channel": "Franse dieren-documentairezender",
+      "antenne-reunion-television-channel": "Televisiezender Antenne Réunion",
+      "french-business-news-channel": "Franse zakennieuwszender",
+      "brionnais-tv-television-channel": "Televisiezender Brionnais TV",
+      "canal-32-television-channel": "Televisiezender Canal 32",
+      "cannes-lerins-tv-television-channel": "Televisiezender Cannes Lérins TV",
+      "dbm-tv-television-channel": "Televisiezender DBM TV",
+      "european-news-in-french": "Europees nieuws in het Frans",
+      "fashiontv-paris-l-original-television-channel": "Televisiezender FashionTV Paris L'Original",
+      "french-video-game-television-channel": "Franse videogamezender",
+      "handicap-tv-france-television-channel": "Televisiezender HANDICAP TV France",
+      "iltv-television-channel": "Televisiezender ILTV",
+      "french-catholic-television-channel": "Franse katholieke televisiezender",
+      "littoral-fm-television-channel": "Televisiezender Littoral FM",
+      "mdl-television-channel": "Televisiezender MDL",
+      "classical-music-television-channel": "Klassieke muziekzender",
+      "monte-carlo-digital-television-television-channel": "Televisiezender Monte Carlo Digital Television",
+      "music-television-channel": "Muziekzender",
+      "myzen-tv-television-channel": "Televisiezender MyZen TV",
+      "novo19-television-channel": "Televisiezender NOVO19",
+      "p2m-tv-television-channel": "Televisiezender P2M TV",
+      "entertainment-television-channel": "Entertainmentzender",
+      "puissance-tv-television-channel": "Televisiezender Puissance TV",
+      "travel-and-adventure-television-channel": "Reis- en avonturenzender",
+      "tv7-colmar-television-channel": "Televisiezender TV7 Colmar",
+      "viamatele-television-channel": "Televisiezender ViàMatélé",
+      "viatelepaese-television-channel": "Televisiezender viàTéléPaese"
+    }
+  },
+  "tv": {
+    "liveBadge": "Livestream",
+    "panelCount": "{{count}} kanaal",
+    "panelCountPlural": "{{count}} kanalen"
+  },
+  "radio": {
+    "liveBadge": "Live"
+  }
+}

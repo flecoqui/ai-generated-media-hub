@@ -1,0 +1,22 @@
+{
+  "contentTitle": "Beautiful Freak",
+  "contentImage": "/content/media/audios/Eels-Beautiful Freak.jpg",
+  "mediaItemList": [
+    {
+      "type": "audio",
+      "title": "Novocaine for the Soul (Live)",
+      "description": "BBC Radio 1 session recording",
+      "duration": "04:15",
+      "url": "/content/media/audios/01-Eels-Beautiful Freak-Novocaine for the Soul (Live from Hell) (Bbc Radio I Version).m4a",
+      "imageUrl": "/content/media/audios/Eels-Beautiful Freak.jpg"
+    },
+    {
+      "type": "audio",
+      "title": "Novocaine for the Soul (Acoustic)",
+      "description": "Unplugged reinterpretation",
+      "duration": "04:15",
+      "url": "/content/media/audios/01-Eels-Beautiful Freak-Novocaine for the Soul (Live from Hell) (Bbc Radio I Version).m4a",
+      "imageUrl": "/content/media/audios/Eels-Beautiful Freak.jpg"
+    }
+  ]
+}

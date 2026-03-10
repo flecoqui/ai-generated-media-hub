@@ -1,0 +1,20 @@
+{
+  "contentTitle": "Featured Video Genres",
+  "contentImage": "/content/images/videos.svg",
+  "mediaItemList": [
+    {
+      "type": "folder",
+      "title": "Drama",
+      "description": "Character-driven storytelling",
+      "url": "/content/videos/drama/content.json",
+      "imageUrl": "/content/images/videos.svg"
+    },
+    {
+      "type": "folder",
+      "title": "Documentary",
+      "description": "Real-world perspectives",
+      "url": "/content/videos/documentary/content.json",
+      "imageUrl": "/content/images/videos.svg"
+    }
+  ]
+}

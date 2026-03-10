@@ -1,0 +1,526 @@
+{
+  "contentTitle": "Live TV Channels",
+  "contentImage": "/content/images/tvchannels.svg",
+  "mediaItemList": [
+    {
+      "type": "tvchannel",
+      "title": "TF1",
+      "description": "Leading French television network",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/tf1hd/browser-HLS8/tf1hd.m3u8",
+      "imageUrl": "/content/media/tvchannels/tf1.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "France 2",
+      "description": "French public television service",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-HLS8/france2hd.m3u8",
+      "imageUrl": "/content/media/tvchannels/france2.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "France 3",
+      "description": "French regional public television",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-HLS8/france3hd.m3u8",
+      "imageUrl": "/content/media/tvchannels/france3.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Canal+",
+      "description": "Premium French television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/canalplusclair/browser-HLS8/canalplusclair.m3u8",
+      "imageUrl": "/content/media/tvchannels/canal.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "France 4",
+      "description": "French digital television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/france4hd/browser-HLS8/france4hd.m3u8",
+      "imageUrl": "/content/media/tvchannels/france4.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "France 5",
+      "description": "French public educational television",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/france5hd/browser-HLS8/france5hd.m3u8",
+      "imageUrl": "/content/media/tvchannels/france5.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "M6",
+      "description": "French commercial television network",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-HLS8/m6hd.m3u8",
+      "imageUrl": "/content/media/tvchannels/m6.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "arte",
+      "description": "arte television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/artehd/browser-HLS8/artehd.m3u8",
+      "imageUrl": "/content/media/tvchannels/arte.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "arte",
+      "description": "arte television channel",
+      "url": "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
+      "imageUrl": "/content/media/tvchannels/arte.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Gulli",
+      "description": "French children's television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/gulli/browser-HLS8/gulli.m3u8",
+      "imageUrl": "/content/media/tvchannels/gulli.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "BFM TV",
+      "description": "French news television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/bfmtv/browser-HLS8/bfmtv.m3u8",
+      "imageUrl": "/content/media/tvchannels/bfmtv.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "CNews",
+      "description": "French news and talk television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/itele/browser-HLS8/itele.m3u8",
+      "imageUrl": "/content/media/tvchannels/cnews.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Franceinfo",
+      "description": "French public news television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/franceinfo/browser-HLS8/franceinfo.m3u8",
+      "imageUrl": "/content/media/tvchannels/franceinfo.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "TV5Monde France Belgique Suisse Monaco",
+      "description": "TV5Monde France Belgique Suisse Monaco television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/tv5mondefbs/browser-HLS8/tv5mondefbs.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "France 24",
+      "description": "French international news television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/france24/browser-HLS8/france24.m3u8",
+      "imageUrl": "/content/media/tvchannels/france24.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "France 24 English",
+      "description": "France 24 in English",
+      "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "France 24 French",
+      "description": "France 24 in French",
+      "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "20 Minutes TV",
+      "description": "20 Minutes TV television channel",
+      "url": "https://live-20minutestv.digiteka.com/1961167769/index.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "LCI",
+      "description": "French news television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/lci/browser-HLS8/lci.m3u8",
+      "imageUrl": "/content/media/tvchannels/lci.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "LCP",
+      "description": "French parliamentary television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/lcp/browser-HLS8/lcp.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Le Figaro IDF",
+      "description": "Le Figaro IDF television channel",
+      "url": "https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "6ter",
+      "description": "French digital television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/6ter/browser-HLS8/6ter.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "TF1 Series Films",
+      "description": "French television channel for series and films",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/hd1/browser-HLS8/hd1.m3u8",
+      "imageUrl": "/content/media/tvchannels/tf1seriesfilms.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "TFX",
+      "description": "French general entertainment television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/nt1/browser-HLS8/nt1.m3u8",
+      "imageUrl": "/content/media/tvchannels/tfx.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "TMC",
+      "description": "French television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/tmc/browser-HLS8/tmc.m3u8",
+      "imageUrl": "/content/media/tvchannels/tmc.png",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "L'Equipe",
+      "description": "French sports television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8",
+      "imageUrl": "/content/media/tvchannels/lequipe.png",
+      "streamType": "hls"
+    },    
+    {
+      "type": "tvchannel",
+      "title": "C Star",
+      "description": "French entertainment television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "RMC Decouverte",
+      "description": "French documentary television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/rmcdecouverte/browser-HLS8/rmcdecouverte.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "RMC Life",
+      "description": "French lifestyle television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/cherie25/browser-HLS8/cherie25.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "RMC Story",
+      "description": "French television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/numero23/browser-HLS8/numero23.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "AB1",
+      "description": "French entertainment television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/ab1/browser-HLS8/ab1.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "ADN TV+",
+      "description": "French animation television channel",
+      "url": "https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Africa 24",
+      "description": "African news television channel",
+      "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Africa 24 Sport",
+      "description": "African sports television channel",
+      "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Africanews French",
+      "description": "African news in French",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Alpe d’Huez TV",
+      "description": "Alpe d’Huez TV television channel",
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Animaux",
+      "description": "French animal documentary channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/animaux/browser-HLS8/animaux.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Antenne Réunion",
+      "description": "Antenne Réunion television channel",
+      "url": "https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "BFM Business",
+      "description": "French business news channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/bfmbusiness/browser-HLS8/bfmbusiness.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Brionnais TV",
+      "description": "Brionnais TV television channel",
+      "url": "https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Canal 32",
+      "description": "Canal 32 television channel",
+      "url": "https://event.vedge.infomaniak.com/livecast/ik:canal32_4/manifest.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Canal J",
+      "description": "French children's television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/canalj/browser-HLS8/canalj.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Cannes Lérins TV",
+      "description": "Cannes Lérins TV television channel",
+      "url": "https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "DBM TV",
+      "description": "DBM TV television channel",
+      "url": "https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Euronews French",
+      "description": "European news in French",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/euronews/browser-HLS8/euronews.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "FashionTV Paris L'Original",
+      "description": "FashionTV Paris L'Original television channel",
+      "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Game One",
+      "description": "French video game television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/gameone/browser-HLS8/gameone.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "HANDICAP TV France",
+      "description": "HANDICAP TV France television channel",
+      "url": "https://srv.webtvmanager.fr:3697/stream/play.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "ILTV",
+      "description": "ILTV television channel",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "KTO",
+      "description": "French Catholic television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/kto/browser-HLS8/kto.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Littoral FM",
+      "description": "Littoral FM television channel",
+      "url": "https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "MDL",
+      "description": "MDL television channel",
+      "url": "http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Mezzo",
+      "description": "Classical music television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/mezzo/browser-HLS8/mezzo.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Monte Carlo Digital Television",
+      "description": "Monte Carlo Digital Television television channel",
+      "url": "https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "MTV",
+      "description": "Music television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/mtvfrance/browser-HLS8/mtvfrance.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "MyZen TV",
+      "description": "MyZen TV television channel",
+      "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-en-plex/playlist.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "NOVO19",
+      "description": "NOVO19 television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/novo19/browser-HLS8/novo19.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "P2M TV",
+      "description": "P2M TV television channel",
+      "url": "https://vdo2.pro-fhi.net:3207/stream/play.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Paramount Channel",
+      "description": "Entertainment television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/paramount/browser-HLS8/paramount.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Planete+",
+      "description": "French documentary television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/planeteplus/browser-HLS8/planeteplus.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Puissance TV",
+      "description": "Puissance TV television channel",
+      "url": "https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "Trek",
+      "description": "Travel and adventure television channel",
+      "url": "https://viamotionhsi.netplus.ch/live/eds/escales/browser-HLS8/escales.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "TV7 Colmar",
+      "description": "TV7 Colmar television channel",
+      "url": "https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "ViàMatélé",
+      "description": "ViàMatélé television channel",
+      "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    },
+    {
+      "type": "tvchannel",
+      "title": "viàTéléPaese",
+      "description": "viàTéléPaese television channel",
+      "url": "https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8",
+      "imageUrl": "/content/images/tvchannels.svg",
+      "streamType": "hls"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "contentTitle": "Start your media journey",
+  "contentImage": "/content/images/photos.svg",
+  "mediaItemList": [
+    {
+      "type": "folder",
+      "title": "Photos",
+      "description": "Browse curated photo collections",
+      "url": "/content/photos/content.json",
+      "imageUrl": "/content/images/photos.svg"
+    },
+    {
+      "type": "folder",
+      "title": "Audio",
+      "description": "Explore artists, albums, and tracks",
+      "url": "/content/audios/content.json",
+      "imageUrl": "/content/images/audios.svg"
+    },
+    {
+      "type": "folder",
+      "title": "Video",
+      "description": "Dive into on-demand movies and shows",
+      "url": "/content/videos/content.json",
+      "imageUrl": "/content/images/videos.svg"
+    },
+    {
+      "type": "folder",
+      "title": "Radio",
+      "description": "Listen to live radio stations",
+      "url": "/content/radios/content.json",
+      "imageUrl": "/content/images/radios.svg"
+    },
+    {
+      "type": "folder",
+      "title": "TV Channels",
+      "description": "Watch live TV streams",
+      "url": "/content/tvchannels/content.json",
+      "imageUrl": "/content/images/tvchannels.svg"
+    },
+    {
+      "type": "folder",
+      "title": "Pages",
+      "description": "Preview UI mockups and layouts",
+      "url": "/content/pages/content.json",
+      "imageUrl": "/content/images/placeholder.svg"
+    }
+  ]
+}

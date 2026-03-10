@@ -1,0 +1,120 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://aimediahub/spec/content-json-schema.json",
+  "title": "Media Folder Content",
+  "type": "object",
+  "required": [
+    "contentTitle",
+    "contentImage",
+    "mediaItemList"
+  ],
+  "properties": {
+    "contentTitle": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Display title for the folder"
+    },
+    "contentImage": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "HTTPS URL to representative image (logo, artwork, genre poster)"
+    },
+    "mediaItemList": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "#/definitions/mediaItem"
+      },
+      "description": "Collection of subfolders or playable media items"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "mediaItem": {
+      "type": "object",
+      "required": [
+        "type",
+        "title",
+        "url"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "folder",
+            "photo",
+            "audio",
+            "video",
+            "radio",
+            "tvchannel"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string"
+        },
+        "duration": {
+          "type": "string",
+          "pattern": "^P(?:T(?:\\d+H)?(?:\\d+M)?(?:\\d+S)?)$",
+          "description": "ISO 8601 duration for audio/video content"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "HTTPS link to media asset or nested content.json"
+        },
+        "imageUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "HTTPS link to artwork or poster"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": { "type": { "const": "folder" } }
+          },
+          "then": {
+            "properties": {
+              "url": {
+                "pattern": "content\\.json$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": { "type": { "enum": ["audio", "video"] } }
+          },
+          "then": {
+            "required": ["duration"],
+            "properties": {
+              "url": {
+                "pattern": "\\.(mp3|flac|aac|mp4)$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": { "type": { "const": "photo" } }
+          },
+          "then": {
+            "properties": {
+              "url": {
+                "pattern": "\\.(jpg|jpeg|png)$"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

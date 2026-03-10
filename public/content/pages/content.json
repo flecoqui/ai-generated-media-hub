@@ -1,0 +1,36 @@
+{
+  "contentTitle": "Experience Mockup Gallery",
+  "contentImage": "/content/images/placeholder.svg",
+  "mediaItemList": [
+    {
+      "type": "photo",
+      "title": "Media Hub Home",
+      "description": "Landing screen concept",
+      "url": "/content/pages/home.png"
+    },
+    {
+      "type": "photo",
+      "title": "Photo Showcase",
+      "description": "Photo browsing layout",
+      "url": "/content/pages/photo-home.png"
+    },
+    {
+      "type": "photo",
+      "title": "Audio Experience",
+      "description": "Album explorer design",
+      "url": "/content/pages/music-home.png"
+    },
+    {
+      "type": "photo",
+      "title": "Radio Studio",
+      "description": "Live radio dashboard",
+      "url": "/content/pages/radio-home.png"
+    },
+    {
+      "type": "photo",
+      "title": "Video Theater",
+      "description": "Streaming shelf concept",
+      "url": "/content/pages/video-home.png"
+    }
+  ]
+}

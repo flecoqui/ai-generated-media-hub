@@ -1,0 +1,13 @@
+{
+  "contentTitle": "Emiliana Torrini Discography",
+  "contentImage": "/content/images/audios.svg",
+  "mediaItemList": [
+    {
+      "type": "folder",
+      "title": "Fisherman's Woman",
+      "description": "Soft-spoken folk storytelling",
+      "url": "/content/audios/emiliana-torrini/fishermans-woman/content.json",
+      "imageUrl": "/content/images/audios.svg"
+    }
+  ]
+}
